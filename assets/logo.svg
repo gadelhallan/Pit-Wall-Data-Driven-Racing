@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="pwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#05070b"/>
+    </linearGradient>
+    <linearGradient id="pwCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal Telemetry Monitor Frame -->
+  <polygon points="10,4 54,4 60,12 60,52 54,60 10,60 4,52 4,12" fill="url(#pwBg)" stroke="#22d3ee" stroke-width="2.5"/>
+  <!-- Subtle Data Grid -->
+  <path d="M 10,18 H 54 M 10,32 H 54 M 10,46 H 54 M 22,8 V 56 M 42,8 V 56" stroke="#1e293b" stroke-width="1"/>
+  <!-- Telemetry Bars (Left) -->
+  <rect x="11" y="34" width="4" height="14" rx="1" fill="#10b981"/>
+  <rect x="17" y="27" width="4" height="21" rx="1" fill="#06b6d4"/>
+  <rect x="23" y="21" width="4" height="27" rx="1" fill="#f59e0b"/>
+  <!-- Racing Speed Curve & Apex Arrow -->
+  <path d="M 10,46 Q 28,42 36,24 T 54,14" fill="none" stroke="url(#pwCyan)" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="56,12 46,13 52,21" fill="#f43f5e"/>
+  <!-- Pit Wall Checkered Strip (Bottom Right) -->
+  <rect x="38" y="46" width="5" height="5" fill="#f8fafc"/>
+  <rect x="43" y="46" width="5" height="5" fill="#334155"/>
+  <rect x="48" y="46" width="5" height="5" fill="#f8fafc"/>
+  <rect x="38" y="51" width="5" height="4" fill="#334155"/>
+  <rect x="43" y="51" width="5" height="4" fill="#f8fafc"/>
+  <rect x="48" y="51" width="5" height="4" fill="#334155"/>
+</svg>

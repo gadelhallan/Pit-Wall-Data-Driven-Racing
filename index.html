@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pit Wall: Data-Driven Racing</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            pit: {
+              bg: '#090b10',
+              panel: '#10141d',
+              card: '#151b26',
+              border: '#222b3a',
+              cyan: '#06b6d4',
+              emerald: '#10b981',
+              amber: '#f59e0b',
+              rose: '#f43f5e',
+              purple: '#a855f7',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Chart.js via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <!-- Custom Telemetry Styles -->
+  <link rel="stylesheet" href="./css/telemetry.css?v=8" />
+</head>
+<body class="bg-pit-bg text-slate-200 font-sans antialiased min-h-screen lg:h-screen lg:overflow-hidden flex flex-col selection:bg-cyan-500/30 selection:text-cyan-200">
+
+  <!-- TOP TELEMETRY HUD -->
+  <header class="shrink-0 z-40 bg-pit-panel/95 backdrop-blur border-b border-pit-border">
+    <div class="max-w-[1600px] mx-auto px-3 py-1.5 flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand & Team -->
+      <div class="flex items-center gap-3">
+        <img src="./assets/logo.svg" alt="Pit Wall: Data-Driven Racing Logo" class="w-9 h-9 rounded-lg shadow-lg shadow-cyan-500/20 shrink-0" />
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-sm font-extrabold tracking-wider uppercase text-white">Pit Wall: Data-Driven Racing</h1>
+            <span class="px-1.5 py-0.5 text-[10px] font-mono font-semibold uppercase rounded bg-cyan-500/15 text-cyan-400 border border-cyan-500/30">Teste Beta v1.0</span>
+          </div>
+          <div id="hud-identity-bar" class="flex items-center gap-2 text-xs text-slate-400">
+            <span class="text-slate-500 font-mono text-[11px]">Aguardando seleção de equipe e piloto...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase Stepper Navigation -->
+      <nav class="flex items-center gap-1 bg-pit-bg/80 p-1 rounded-lg border border-pit-border" aria-label="Fases da Etapa">
+        <button id="nav-phase-1" data-phase="1" class="phase-tab px-3 py-1.5 rounded-md text-xs font-semibold transition-all flex items-center gap-2">
+          <span class="w-5 h-5 rounded-full text-[11px] font-mono flex items-center justify-center border">1</span>
+          <span>HQ & Scouting</span>
+        </button>
+        <span class="text-slate-600 text-xs">›</span>
+        <button id="nav-phase-2" data-phase="2" class="phase-tab px-3 py-1.5 rounded-md text-xs font-semibold transition-all flex items-center gap-2">
+          <span class="w-5 h-5 rounded-full text-[11px] font-mono flex items-center justify-center border">2</span>
+          <span>Garagem & Telemetria</span>
+        </button>
+        <span class="text-slate-600 text-xs">›</span>
+        <button id="nav-phase-3" data-phase="3" class="phase-tab px-3 py-1.5 rounded-md text-xs font-semibold transition-all flex items-center gap-2">
+          <span class="w-5 h-5 rounded-full text-[11px] font-mono flex items-center justify-center border">3</span>
+          <span>Pit Wall Live</span>
+        </button>
+        <div class="h-4 w-px bg-pit-border mx-0.5"></div>
+        <button id="nav-phase-4" data-phase="4" class="phase-tab px-2.5 py-1.5 rounded-md text-xs font-semibold transition-all flex items-center gap-1.5">
+          <span>🏆</span>
+          <span>Classificação</span>
+        </button>
+        <button id="nav-phase-5" data-phase="5" class="phase-tab px-2.5 py-1.5 rounded-md text-xs font-semibold transition-all flex items-center gap-1.5">
+          <span>🔧</span>
+          <span>P&D & Melhorias</span>
+        </button>
+      </nav>
+
+      <!-- Global Metrics HUD -->
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-4 bg-pit-bg/70 px-3 py-1.5 rounded-lg border border-pit-border">
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400">Etapa</div>
+            <div id="hud-round" class="font-mono text-sm font-bold text-white tabular-nums">S01 · R01/24</div>
+          </div>
+          <div class="h-6 w-px bg-pit-border"></div>
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400">Circuito</div>
+            <div id="hud-circuit" class="text-xs font-semibold text-cyan-300 max-w-[150px] truncate">GP do Bahrein</div>
+          </div>
+          <div class="h-6 w-px bg-pit-border"></div>
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400">Orçamento</div>
+            <div id="hud-budget" class="font-mono text-sm font-bold text-emerald-400 tabular-nums">--</div>
+          </div>
+          <div class="h-6 w-px bg-pit-border"></div>
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-slate-400">Pontos</div>
+            <div id="hud-points" class="font-mono text-sm font-bold text-amber-400 tabular-nums">0 PTS</div>
+          </div>
+        </div>
+
+        <!-- System Actions -->
+        <div class="flex items-center gap-1.5">
+          <button id="btn-save-game" title="Salvar Progresso (LocalStorage)" class="px-2.5 py-1.5 rounded bg-pit-card hover:bg-slate-800 border border-pit-border text-xs font-mono text-slate-300 transition-colors">
+            SAVE
+          </button>
+          <button id="btn-reset-game" title="Reiniciar Carreira" class="px-2.5 py-1.5 rounded bg-pit-card hover:bg-rose-950/60 border border-pit-border hover:border-rose-500/40 text-xs font-mono text-slate-400 hover:text-rose-300 transition-colors">
+            RESET
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOAST NOTIFICATION AREA -->
+  <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- MAIN WORKSPACE -->
+  <main id="app-root" class="flex-1 min-h-0 flex flex-col lg:overflow-hidden max-w-[1600px] w-full mx-auto px-3 py-2.5">
+    <!-- Dynamic Phase Views Rendered Here -->
+    <div class="flex items-center justify-center h-64 text-slate-400 font-mono text-sm">
+      Inicializando sistemas de telemetria...
+    </div>
+  </main>
+
+  <!-- FOOTER STATUS BAR -->
+  <footer class="shrink-0 border-t border-pit-border bg-pit-panel/80 text-[10px] font-mono text-slate-500 py-1 px-3">
+    <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span>PIT WALL: DATA-DRIVEN RACING // ENGINE: ES6+ PURE MATH // STORAGE: LOCAL_CLOUD_READY</span>
+      <span id="footer-status" class="text-slate-400">SYS_READY</span>
+    </div>
+  </footer>
+
+  <!-- Main Application Entry -->
+  <script type="module" src="./js/app.js?v=8"></script>
+</body>
+</html>

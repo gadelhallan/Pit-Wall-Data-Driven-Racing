@@ -1,0 +1,1110 @@
+[
+  {
+    "round": 1,
+    "id": "cir_01",
+    "name": "GP do Bahrein",
+    "trackName": "Circuito Internacional do Bahrein (Sakhir)",
+    "country": "Bahrein",
+    "totalLaps": 57,
+    "trackLengthKm": 5.412,
+    "baseLapTime": 92.6,
+    "pitLossTime": 22.5,
+    "tireStress": 1.24,
+    "powerSensitivity": 0.74,
+    "aeroSensitivity": 0.56,
+    "rainProbability": 0,
+    "noRain": true,
+    "characteristics": "Asfalto extremamente abrasivo no deserto com freadas pesadas nas curvas 1, 4 e 11; exige ótima tração e controle térmico traseiro. Clima árido do Oriente Médio: 0% de chance de chuva — corrida 100% seca.",
+    "trackPath": "M 70,200 L 290,200 C 315,200 322,185 310,165 L 265,115 C 252,102 265,86 286,88 L 332,94 C 350,96 355,72 336,60 L 245,42 C 222,38 205,52 198,74 L 182,126 C 175,146 150,148 138,132 L 108,88 C 94,68 62,74 56,98 L 48,170 C 45,190 55,200 70,200 Z",
+    "startPoint": { "x": 180, "y": 200 },
+    "raceSituations": [
+      {
+        "title": "Duelo na Freada da Curva 1 (Sakhir)",
+        "category": "Ultrapassagem",
+        "description": "Você está a 0.4s do carro à frente na reta principal com DRS aberto, mas o rival fechou a linha interna para a Curva 1. Vento de cauda na freada.",
+        "options": [
+          { "id": "rs_1a", "label": "Preparar o 'switchback' (cruzada por fora e retomada por dentro na Curva 2)", "detail": "Freia 5m mais cedo para sair com mais tração rumo à Curva 4.", "isCorrect": true },
+          { "id": "rs_1b", "label": "Forçar mergulho tardio por dentro mesmo com espaço mínimo", "detail": "Risco alto de travamento dianteiro com vento de cauda.", "isCorrect": false },
+          { "id": "rs_1c", "label": "Desativar o ERS na reta para economizar bateria", "detail": "Perde o embalo do vácuo antes da zona de freada.", "isCorrect": false },
+          { "id": "rs_1d", "label": "Fazer lift-and-coast antes da placa de 150m", "detail": "Entrega a posição de ataque para o carro de trás.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": -1, "summary": "Manobra perfeita na Curva 2! Ultrapassagem limpa (-1.4s)." },
+        "penalty": { "timeGain": 1.6, "wearDelta": 4, "summary": "Travamento na Curva 1 comprometeu a saída (+1.6s e +4% desgaste)." }
+      },
+      {
+        "title": "Alerta Térmico no Asfalto Abrasivo",
+        "category": "Dados de Corrida",
+        "description": "A telemetria mostra a carcaça do pneu traseiro esquerdo subindo para 119°C nas curvas 9 e 10 (descida em apoio).",
+        "options": [
+          { "id": "rs_2a", "label": "Mover balanço de freio 1% para frente e suavizar aceleração na saída da Curva 10", "detail": "Alivia o estresse térmico traseiro preservando a velocidade na reta oposta.", "isCorrect": true },
+          { "id": "rs_2b", "label": "Ativar modo Push máximo nas curvas lentas", "detail": "Aumenta ainda mais a patinagem traseira.", "isCorrect": false },
+          { "id": "rs_2c", "label": "Jogar balanço de freio 3% para trás", "detail": "Superaquece os pneus traseiros nas freadas pesadas.", "isCorrect": false },
+          { "id": "rs_2d", "label": "Ignorar a leitura e atacar zebras altas", "detail": "Acelera a delaminação do composto.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.6, "wearDelta": -6, "summary": "Temperatura traseira estabilizada (-0.6s e -6% desgaste)." },
+        "penalty": { "timeGain": 1.3, "wearDelta": 7, "summary": "Superaquecimento agravado (+1.3s e +7% desgaste)." }
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "id": "cir_02",
+    "name": "GP da Arábia Saudita",
+    "trackName": "Circuito Corniche de Jeddah",
+    "country": "Arábia Saudita",
+    "totalLaps": 50,
+    "trackLengthKm": 6.174,
+    "baseLapTime": 91.2,
+    "pitLossTime": 20.5,
+    "tireStress": 0.98,
+    "powerSensitivity": 0.84,
+    "aeroSensitivity": 0.58,
+    "rainProbability": 0,
+    "noRain": true,
+    "characteristics": "O circuito urbano mais rápido do calendário à beira do Mar Vermelho, com 27 curvas fluidas entre muros próximos e altíssima velocidade média. Clima árido do Oriente Médio: 0% de chance de chuva — corrida 100% seca.",
+    "trackPath": "M 65,185 L 265,185 C 310,185 335,165 342,135 C 348,108 328,78 302,68 C 282,60 258,72 242,92 L 210,122 C 194,136 174,118 158,96 C 142,74 115,62 92,72 C 64,84 52,118 54,152 C 55,172 58,185 65,185 Z",
+    "startPoint": { "x": 160, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Jogo de DRS na Curva 27 (Jeddah)",
+        "category": "Ultrapassagem",
+        "description": "Você está a 0.3s do rival na aproximação do hairpin final (Curva 27), onde a linha de detecção do DRS da reta principal fica logo antes da freada.",
+        "options": [
+          { "id": "rs_3a", "label": "Segurar atrás até a linha de detecção da Curva 27 e abrir o ataque apenas na reta principal", "detail": "Garante o DRS na reta dos boxes sem dar o troco imediato ao rival.", "isCorrect": true },
+          { "id": "rs_3b", "label": "Passar por dentro antes da linha de detecção da Curva 27", "detail": "Entrega o DRS da reta principal para o adversário retomar a posição.", "isCorrect": false },
+          { "id": "rs_3c", "label": "Desligar o ERS antes da Curva 27", "detail": "Perde tração na saída rumo à linha de chegada.", "isCorrect": false },
+          { "id": "rs_3d", "label": "Tentar passar pelo muro externo da Curva 24 no Setor 2", "detail": "Trecho cego sem espaço lateral entre os muros.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Leitura perfeita do DRS na Curva 27! Ultrapassagem consolidada (-1.4s)." },
+        "penalty": { "timeGain": 1.3, "wearDelta": 2, "summary": "Tomou o troco de DRS na reta principal (+1.3s)." }
+      },
+      {
+        "title": "Estabilidade nos Esses Cegos do Setor 1",
+        "category": "Dados de Corrida",
+        "description": "Na sequência de 250 km/h das Curvas 4 a 10, o carro sofre micro-escorregadas traseiras perto dos muros de concreto.",
+        "options": [
+          { "id": "rs_4a", "label": "Subir um clique de carga diferencial (diff mid) e evitar as zebras internas altas", "detail": "Estabiliza o balanço aerodinâmico nos Esses rápidos preservando os pneus.", "isCorrect": true },
+          { "id": "rs_4b", "label": "Atacar agressivamente as zebras altas das Curvas 6 e 8", "detail": "Lança o carro contra o muro externo na saída.", "isCorrect": false },
+          { "id": "rs_4c", "label": "Jogar o balanço de freio 3% para trás", "detail": "Desestabiliza a traseira nas reduções rápidas.", "isCorrect": false },
+          { "id": "rs_4d", "label": "Reduzir ritmo para Eco apenas nos Esses", "detail": "Perde 0.6s por volta no setor de maior velocidade média.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": -4, "summary": "Estabilidade total entre os muros de Jeddah (-0.8s e -4% desgaste)." },
+        "penalty": { "timeGain": 1.7, "wearDelta": 5, "summary": "Correções constantes nos Esses custaram tempo (+1.7s)." }
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "id": "cir_03",
+    "name": "GP da Austrália",
+    "trackName": "Circuito de Albert Park (Melbourne)",
+    "country": "Austrália",
+    "totalLaps": 58,
+    "trackLengthKm": 5.278,
+    "baseLapTime": 80.6,
+    "pitLossTime": 20.5,
+    "tireStress": 1.02,
+    "powerSensitivity": 0.68,
+    "aeroSensitivity": 0.66,
+    "rainProbability": 0.24,
+    "characteristics": "Traçado semi-urbano veloz ao redor do lago; altíssima velocidade na sequência das curvas 9–10 e muros próximos com alto risco de Safety Car.",
+    "trackPath": "M 85,195 L 250,195 C 275,195 292,182 296,162 L 308,118 C 315,92 345,86 355,66 C 362,48 338,34 306,40 L 222,58 C 196,64 178,52 152,50 C 120,48 92,62 84,88 L 62,150 C 52,175 64,195 85,195 Z",
+    "startPoint": { "x": 165, "y": 195 },
+    "raceSituations": [
+      {
+        "title": "Sequência de Alta Velocidade (Curvas 9–10)",
+        "category": "Dados de Corrida",
+        "description": "Rajadas de vento lateral na beira do lago estão tirando estabilidade da traseira na chicane rápida de 250 km/h.",
+        "options": [
+          { "id": "rs_5a", "label": "Subir um clique de carga diferencial (diff entry) para estabilizar a entrada", "detail": "Mantém a traseira plantada sem sacrificar velocidade de reta.", "isCorrect": true },
+          { "id": "rs_5b", "label": "Tirar o pé completamente antes da Curva 9", "detail": "Perde mais de 0.5s na reta seguinte.", "isCorrect": false },
+          { "id": "rs_5c", "label": "Abrir o DRS manualmente antes do vértice", "detail": "Perda perigosa de carga aerodinâmica traseira.", "isCorrect": false },
+          { "id": "rs_5d", "label": "Subir na zebra interna agressivamente", "detail": "Desequilibra o assoalho em alta velocidade.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.1, "wearDelta": -3, "summary": "Traseira firme nas Curvas 9–10 (-1.1s e -3% desgaste)." },
+        "penalty": { "timeGain": 1.8, "wearDelta": 5, "summary": "Escapada na saída da Curva 10 custou tempo (+1.8s)." }
+      },
+      {
+        "title": "Pressão no Tráfego do Setor 3",
+        "category": "Situação Prevista",
+        "description": "Dois retardatários brigam à frente na entrada do setor final; o rival atrás está a 0.9s pronto para tentar o undercut.",
+        "options": [
+          { "id": "rs_6a", "label": "Usar descarga elétrica (Overtake) na reta pós-Curva 10 para passar antes das curvas lentas", "detail": "Evita perder 1.5s preso atrás do tráfego no Setor 3.", "isCorrect": true },
+          { "id": "rs_6b", "label": "Esperar o Setor 3 para tentar passar nas curvas fechadas", "detail": "Fica preso em ar sujo até a reta principal.", "isCorrect": false },
+          { "id": "rs_6c", "label": "Colocar modo Eco atrás dos retardatários", "detail": "Permite ao rival de trás fechar a distância para ataque.", "isCorrect": false },
+          { "id": "rs_6d", "label": "Frear tarde no muro da Curva 13 sem espaço", "detail": "Risco alto de dano na asa dianteira.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": 0, "summary": "Tráfego superado com precisão (-1.5s ganhos)." },
+        "penalty": { "timeGain": 1.7, "wearDelta": 3, "summary": "Preso no Setor 3 em ar sujo (+1.7s perdidos)." }
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "id": "cir_04",
+    "name": "GP do Japão",
+    "trackName": "Circuito Internacional de Suzuka",
+    "country": "Japão",
+    "totalLaps": 53,
+    "trackLengthKm": 5.807,
+    "baseLapTime": 91.0,
+    "pitLossTime": 22.0,
+    "tireStress": 1.28,
+    "powerSensitivity": 0.60,
+    "aeroSensitivity": 0.82,
+    "rainProbability": 0.36,
+    "characteristics": "Traçado técnico em formato de '8' com esses de alta carga lateral no Setor 1, Degner, Spoon e 130R; exige equilíbrio aerodinâmico cirúrgico.",
+    "trackPath": "M 75,180 L 175,180 L 210,135 C 228,112 248,132 232,155 C 216,178 242,202 272,188 L 325,160 C 350,145 358,108 336,88 L 280,46 C 258,34 226,44 214,68 L 190,115 L 145,80 C 124,64 96,72 86,98 L 60,152 C 52,168 60,180 75,180 Z",
+    "startPoint": { "x": 125, "y": 180 },
+    "raceSituations": [
+      {
+        "title": "Desgaste nos Esses do Setor 1",
+        "category": "Dados de Corrida",
+        "description": "O pneu dianteiro esquerdo está sofrendo graining nas mudanças rápidas de direção entre as Curvas 3 e 6.",
+        "options": [
+          { "id": "rs_7a", "label": "Sacrificar levemente a entrada da Curva 4 para priorizar o traçado contínuo até a Curva 7", "detail": "Reduz o ângulo de esterçamento e elimina o graining.", "isCorrect": true },
+          { "id": "rs_7b", "label": "Atacar mais forte a zebra da Curva 5", "detail": "Piora o desgaste do ombro externo dianteiro.", "isCorrect": false },
+          { "id": "rs_7c", "label": "Zerar a carga do ERS no Setor 1", "detail": "Não resolve o problema mecânico dianteiro e perde tempo.", "isCorrect": false },
+          { "id": "rs_7d", "label": "Aumentar ritmo em modo Push apenas no Setor 1", "detail": "Superaquece o pneu dianteiro esquerdo imediatamente.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -7, "summary": "Graining dianteiro eliminado (-0.9s e -7% desgaste)." },
+        "penalty": { "timeGain": 1.5, "wearDelta": 8, "summary": "Graining severo reduziu o grip frontal (+1.5s e +8% desgaste)." }
+      },
+      {
+        "title": "Ataque na 130R rumo à Chicane Casio",
+        "category": "Ultrapassagem",
+        "description": "Você saiu colado da Spoon Curve e tem chance de atacar o rival na aproximação da 130R e da Chicane final.",
+        "options": [
+          { "id": "rs_8a", "label": "Colar no vácuo após a 130R e frear por fora na entrada da Chicane Casio", "detail": "Garante lado interno para a segunda perna da chicane e tração na reta.", "isCorrect": true },
+          { "id": "rs_8b", "label": "Tentar emparelhar lado a lado dentro da 130R", "detail": "Ar sujo no meio da curva de 300 km/h causa saída de frente.", "isCorrect": false },
+          { "id": "rs_8c", "label": "Frear 20m antes para economizar combustível", "detail": "Perde toda a janela de ultrapassagem.", "isCorrect": false },
+          { "id": "rs_8d", "label": "Cortar a chicane propositalmente", "detail": "Resultaria em devolução de posição e perda de tempo.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.3, "wearDelta": 0, "summary": "Ultrapassagem cirúrgica na Chicane Casio (-1.3s)!" },
+        "penalty": { "timeGain": 1.4, "wearDelta": 3, "summary": "Perdeu carga aerodinâmica no ar sujo (+1.4s)." }
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "id": "cir_05",
+    "name": "GP da China",
+    "trackName": "Circuito Internacional de Xangai",
+    "country": "China",
+    "totalLaps": 56,
+    "trackLengthKm": 5.451,
+    "baseLapTime": 95.5,
+    "pitLossTime": 22.8,
+    "tireStress": 1.22,
+    "powerSensitivity": 0.72,
+    "aeroSensitivity": 0.70,
+    "rainProbability": 0.28,
+    "characteristics": "Traçado técnico com a interminável Curva 1–2 em espiral que castiga o pneu dianteiro esquerdo e reta oposta de 1.17 km rumo ao hairpin da Curva 14.",
+    "trackPath": "M 75,185 L 245,185 C 275,185 288,162 272,142 C 254,122 222,126 218,146 C 214,162 238,165 258,150 L 315,108 C 342,88 345,56 320,46 L 235,44 C 208,44 195,64 185,88 L 152,132 L 104,75 C 84,54 58,64 56,95 L 54,162 C 54,178 62,185 75,185 Z",
+    "startPoint": { "x": 155, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Caracol das Curvas 1–3 (Pneu Dianteiro Esquerdo)",
+        "category": "Dados de Corrida",
+        "description": "O apoio prolongado na entrada decrescente das Curvas 1 e 2 está gerando desgaste acelerado no ombro dianteiro esquerdo.",
+        "options": [
+          { "id": "rs_9a", "label": "Suavizar a entrada na Curva 1 e atrasar a retomada para sair forte na Curva 3", "detail": "Reduz o deslizamento lateral preservando o pneu para o restante do stint.", "isCorrect": true },
+          { "id": "rs_9b", "label": "Entrar no limite máximo na Curva 1 e forçar o volante fechado", "detail": "Destrói o pneu dianteiro esquerdo em poucas voltas.", "isCorrect": false },
+          { "id": "rs_9c", "label": "Jogar balanço de freio 3% para dianteira", "detail": "Trava e superaquece ainda mais o pneu dianteiro esquerdo.", "isCorrect": false },
+          { "id": "rs_9d", "label": "Usar modo Push na saída da Curva 2 em marcha baixa", "detail": "Provoca saída de frente e desgaste duplo.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": -6, "summary": "Dianteiro esquerdo preservado no Caracol (-0.8s e -6% desgaste)." },
+        "penalty": { "timeGain": 1.5, "wearDelta": 7, "summary": "Graining severo comprometeu o Setor 1 (+1.5s e +7% desgaste)." }
+      },
+      {
+        "title": "Freada da Curva 14 após Reta de 1.17 km",
+        "category": "Ultrapassagem",
+        "description": "Você saiu colado da Curva 13 inclinada e tem vácuo + DRS rumo à freada pesada do hairpin da Curva 14.",
+        "options": [
+          { "id": "rs_10a", "label": "Ativar Overtake na segunda metade da reta e frear por dentro defendendo a tangência", "detail": "Completa a manobra antes do hairpin sem deixar espaço para o troco.", "isCorrect": true },
+          { "id": "rs_10b", "label": "Tentar passar por fora na zebra escorregadia da Curva 14", "detail": "Fica sem aderência na área suja e perde posição na saída.", "isCorrect": false },
+          { "id": "rs_10c", "label": "Desativar o ERS para poupar bateria", "detail": "Falta velocidade final para emparelhar na placa de 100m.", "isCorrect": false },
+          { "id": "rs_10d", "label": "Frear 25m antes para fazer economia extrema", "detail": "Entrega espaço e permite defesa tranquila do rival.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Ultrapassagem firme no hairpin da Curva 14 (-1.4s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 3, "summary": "Faltou tração na linha externa (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "id": "cir_06",
+    "name": "GP de Miami",
+    "trackName": "Autódromo Internacional de Miami",
+    "country": "EUA",
+    "totalLaps": 57,
+    "trackLengthKm": 5.412,
+    "baseLapTime": 90.2,
+    "pitLossTime": 21.0,
+    "tireStress": 1.08,
+    "powerSensitivity": 0.72,
+    "aeroSensitivity": 0.62,
+    "rainProbability": 0.22,
+    "characteristics": "Longas retas de alta velocidade com três zonas de DRS intercaladas por um miolo apertado sob o viaduto na seção das curvas 11–16.",
+    "trackPath": "M 70,190 L 295,190 C 325,190 342,165 330,138 L 302,88 C 292,70 272,62 250,68 L 195,85 C 175,92 162,75 154,58 C 144,38 110,38 92,58 L 58,108 C 44,130 48,190 70,190 Z",
+    "startPoint": { "x": 170, "y": 190 },
+    "raceSituations": [
+      {
+        "title": "Gestão de Bateria na Reta Oposta (1.28 km)",
+        "category": "Ultrapassagem",
+        "description": "O carro da frente tem ótima velocidade final; seu engenheiro vê chance de passar na freada da Curva 17.",
+        "options": [
+          { "id": "rs_11a", "label": "Carregar o ERS no miolo lento (Curvas 11–16) e soltar 100% no fim da reta oposta", "detail": "Combina DRS + pico elétrico na zona de maior velocidade.", "isCorrect": true },
+          { "id": "rs_11b", "label": "Descarregar todo o ERS já na saída da Curva 8", "detail": "Bateria acaba no meio da reta oposta.", "isCorrect": false },
+          { "id": "rs_11c", "label": "Usar modo Eco até o fim da corrida", "detail": "Fica vulnerável aos ataques por trás.", "isCorrect": false },
+          { "id": "rs_11d", "label": "Tentar passar por dentro no trecho estreito do viaduto", "detail": "Sem espaço lateral; risco de toque no muro.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Deploy perfeito na reta oposta! Posição ganha (-1.4s)." },
+        "penalty": { "timeGain": 1.2, "wearDelta": 2, "summary": "Clipping de bateria impediu a ultrapassagem (+1.2s)." }
+      },
+      {
+        "title": "Asfalto Quente & Pressão de Pneus",
+        "category": "Dados de Corrida",
+        "description": "Temperatura da pista passou de 46°C; os pneus traseiros estão perdendo tração na saída do Hairpin da Curva 17.",
+        "options": [
+          { "id": "rs_12a", "label": "Usar marcha mais alta (3ª em vez de 2ª) na retomada da Curva 17", "detail": "Evita patinagem e mantém os pneus dentro da janela.", "isCorrect": true },
+          { "id": "rs_12b", "label": "Reduzir para 1ª marcha e acelerar forte", "detail": "Destrói os pneus traseiros por excesso de torque.", "isCorrect": false },
+          { "id": "rs_12c", "label": "Pressionar botão Overtake em todas as curvas lentas", "detail": "Superaquece os compostos traseiros.", "isCorrect": false },
+          { "id": "rs_12d", "label": "Frear mais tarde com pneus quentes", "detail": "Aumenta risco de travamento na frente.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.7, "wearDelta": -5, "summary": "Tração suave na Curva 17 (-0.7s e -5% desgaste)." },
+        "penalty": { "timeGain": 1.1, "wearDelta": 6, "summary": "Patinagem aumentou degradação (+1.1s e +6% desgaste)." }
+      }
+    ]
+  },
+  {
+    "round": 7,
+    "id": "cir_07",
+    "name": "GP do Canadá",
+    "trackName": "Circuito Gilles Villeneuve (Montreal)",
+    "country": "Canadá",
+    "totalLaps": 70,
+    "trackLengthKm": 4.361,
+    "baseLapTime": 74.5,
+    "pitLossTime": 19.5,
+    "tireStress": 0.96,
+    "powerSensitivity": 0.78,
+    "aeroSensitivity": 0.42,
+    "rainProbability": 0.34,
+    "characteristics": "Circuito de aceleração e freada brutal com chicanes rápidas, uso intenso de zebras e o famoso Muro dos Campeões na última curva.",
+    "trackPath": "M 65,175 L 285,175 C 315,175 335,155 328,132 L 308,82 C 298,58 270,52 245,62 L 195,82 L 155,62 C 132,50 104,58 88,80 L 58,130 C 48,150 52,175 65,175 Z",
+    "startPoint": { "x": 150, "y": 175 },
+    "raceSituations": [
+      {
+        "title": "Temperatura Crítica dos Freios em Montreal",
+        "category": "Dados de Corrida",
+        "description": "As freadas de 320 km/h para 70 km/h no Hairpin e na última chicane elevaram os discos dianteiros a 960°C.",
+        "options": [
+          { "id": "rs_13a", "label": "Fazer lift-and-coast de 60m antes das freadas das Curvas 10 e 13", "detail": "Resfria os discos em ~90°C sem perder ritmo significativo.", "isCorrect": true },
+          { "id": "rs_13b", "label": "Frear ainda mais tarde para passar menos tempo no pedal", "detail": "Aumenta a energia térmica de pico e risco de falha.", "isCorrect": false },
+          { "id": "rs_13c", "label": "Atacar em modo Push na reta do cassino", "detail": "Chega com mais velocidade na freada crítica.", "isCorrect": false },
+          { "id": "rs_13d", "label": "Subir agressivamente na zebra do Muro dos Campeões", "detail": "Risco imediato de dano na suspensão.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.5, "wearDelta": -4, "summary": "Freios resfriados com segurança (-0.5s e -4% desgaste)." },
+        "penalty": { "timeGain": 1.9, "wearDelta": 5, "summary": "Fading de freio causou passagem reta na chicane (+1.9s)." }
+      },
+      {
+        "title": "Janela de Undercut no Pit Lane Curto",
+        "category": "Situação Prevista",
+        "description": "Com pit loss baixo (~19.5s), seu rival direto entrou no box agora. O delta de volta de entrada está em aberto.",
+        "options": [
+          { "id": "rs_14a", "label": "Ativar modo Push total nesta volta (In-lap) evitando as zebras altas", "detail": "Extrai 0.8s antes de parar ou defender a posição na pista.", "isCorrect": true },
+          { "id": "rs_14b", "label": "Mudar para modo Eco para poupar pneu gasto", "detail": "Entrega o undercut facilmente ao rival.", "isCorrect": false },
+          { "id": "rs_14c", "label": "Reduzir ritmo na reta principal", "detail": "Perde tempo precioso na saída do pit.", "isCorrect": false },
+          { "id": "rs_14d", "label": "Forçar freio frio na saída da chicane", "detail": "Provoca travamento desnecessário.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.3, "wearDelta": 1, "summary": "In-lap voadora garantiu a posição à frente (-1.3s)!" },
+        "penalty": { "timeGain": 1.5, "wearDelta": 2, "summary": "Rival completou o undercut com folga (+1.5s)." }
+      }
+    ]
+  },
+  {
+    "round": 8,
+    "id": "cir_08",
+    "name": "GP de Mônaco",
+    "trackName": "Circuito de Monte Carlo",
+    "country": "Mônaco",
+    "totalLaps": 78,
+    "trackLengthKm": 3.337,
+    "baseLapTime": 74.0,
+    "pitLossTime": 19.2,
+    "tireStress": 0.78,
+    "powerSensitivity": 0.22,
+    "aeroSensitivity": 0.94,
+    "rainProbability": 0.22,
+    "characteristics": "Traçado urbano histórico e estreitíssimo entre guard-rails; ultrapassagem quase impossível, exigindo estratégia pura de overcut e ritmo livre.",
+    "trackPath": "M 80,190 L 210,185 C 235,184 252,170 250,148 L 245,112 L 292,86 C 318,72 342,92 332,120 L 315,160 L 270,175 L 220,162 L 175,120 L 125,85 C 95,66 64,86 68,120 L 72,168 C 73,182 76,190 80,190 Z",
+    "startPoint": { "x": 145, "y": 188 },
+    "raceSituations": [
+      {
+        "title": "Estratégia de Overcut em Monte Carlo",
+        "category": "Situação Prevista",
+        "description": "O carro à frente parou nos boxes e saiu preso atrás de um grupo lento na Curva da Piscina. Você tem pista livre à frente.",
+        "options": [
+          { "id": "rs_15a", "label": "Ficar na pista e dar 2 voltas de classificação (Push máximo) aproveitando ar limpo", "detail": "Ganha mais de 1.5s sobre o rival preso no tráfego.", "isCorrect": true },
+          { "id": "rs_15b", "label": "Economizar pneus em modo Eco mesmo com pista livre", "detail": "Desperdiça a janela de overcut.", "isCorrect": false },
+          { "id": "rs_15c", "label": "Tentar forçar limite nos muros da Tabacaria sem necessidade", "detail": "Risco altíssimo de batida no guard-rail.", "isCorrect": false },
+          { "id": "rs_15d", "label": "Descarregar bateria apenas na subida do Cassino", "detail": "Perde tração na saída do túnel.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.8, "wearDelta": 2, "summary": "Overcut magistral! Saiu na frente após o pit (-1.8s)." },
+        "penalty": { "timeGain": 1.6, "wearDelta": 1, "summary": "Ritmo conservador demais custou a posição (+1.6s)." }
+      },
+      {
+        "title": "Defesa na Saída do Túnel (Nouvelle Chicane)",
+        "category": "Ultrapassagem",
+        "description": "O adversário vem embalado no vácuo dentro do túnel tentando um mergulho desesperado na Nouvelle Chicane.",
+        "options": [
+          { "id": "rs_16a", "label": "Posicionar o carro no centro-esquerda antes da placa de freada, protegendo o vértice interno", "detail": "Força o rival para a linha suja por fora sem espaço.", "isCorrect": true },
+          { "id": "rs_16b", "label": "Deixar a linha interna aberta e tentar cruzar por fora", "detail": "Em Mônaco, quem ganha o interno fecha a porta.", "isCorrect": false },
+          { "id": "rs_16c", "label": "Frear 30m mais tarde na parte ondulada", "detail": "Trava as rodas e obriga a cortar a chicane.", "isCorrect": false },
+          { "id": "rs_16d", "label": "Desligar o ERS na saída da Portier", "detail": "Entrega velocidade na entrada do túnel.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": 0, "summary": "Defesa impecável na Nouvelle Chicane (-0.8s)." },
+        "penalty": { "timeGain": 1.5, "wearDelta": 3, "summary": "Linha aberta permitiu o mergulho do rival (+1.5s)." }
+      }
+    ]
+  },
+  {
+    "round": 9,
+    "id": "cir_09",
+    "name": "GP de Portugal",
+    "trackName": "Autódromo Internacional do Algarve (Portimão)",
+    "country": "Portugal",
+    "totalLaps": 66,
+    "trackLengthKm": 4.653,
+    "baseLapTime": 79.8,
+    "pitLossTime": 21.5,
+    "tireStress": 1.18,
+    "powerSensitivity": 0.64,
+    "aeroSensitivity": 0.76,
+    "rainProbability": 0.18,
+    "characteristics": "Montanha-russa portuguesa com fortes variações de elevação, curvas cegas em descida, vento costeiro e a longa Curva 15 em aceleração plena para a reta.",
+    "trackPath": "M 70,185 L 285,185 C 318,185 338,162 325,134 C 310,104 282,112 268,94 C 254,76 268,48 242,44 L 185,54 C 158,60 154,94 134,102 C 110,112 96,76 74,88 C 52,102 48,158 58,178 C 61,183 65,185 70,185 Z",
+    "startPoint": { "x": 175, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Rajada de Vento na Descida da Curva 8",
+        "category": "Dados de Corrida",
+        "description": "O vento costeiro do Algarve aumentou na freada cega em descida da Curva 5 e no apoio rápido da Curva 15.",
+        "options": [
+          { "id": "rs_17a", "label": "Antecipar levemente a freada na descida e priorizar saída limpa da Curva 15", "detail": "Evita travamento dianteiro com vento de cauda e garante velocidade na reta.", "isCorrect": true },
+          { "id": "rs_17b", "label": "Frear no limite absoluto em descida com vento de cauda", "detail": "Trava a roda interna e espalha na saída.", "isCorrect": false },
+          { "id": "rs_17c", "label": "Reduzir carga do motor para Eco na subida da reta", "detail": "Entrega terreno fácil para quem vem com DRS.", "isCorrect": false },
+          { "id": "rs_17d", "label": "Atacar a zebra alta interna da Curva 11", "detail": "Desestabiliza a suspensão no ponto cego.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -4, "summary": "Controle preciso nas ondulações de Portimão (-0.9s e -4% desgaste)." },
+        "penalty": { "timeGain": 1.6, "wearDelta": 5, "summary": "Escapada na descida custou tração (+1.6s)." }
+      },
+      {
+        "title": "Duelo na Freada em Descida da Curva 1",
+        "category": "Ultrapassagem",
+        "description": "Você embalou na Curva 15 e abriu o DRS na reta principal de 970m rumo à rápida Curva 1.",
+        "options": [
+          { "id": "rs_18a", "label": "Emparelhar por fora na reta, frear progressivo e segurar a linha interna para a Curva 2", "detail": "Aproveita o asfalto largo de Portimão para consolidar a posição até a Curva 3.", "isCorrect": true },
+          { "id": "rs_18b", "label": "Mudar de direção na zona de freada da Curva 1", "detail": "Perde estabilidade na transição inclinada.", "isCorrect": false },
+          { "id": "rs_18c", "label": "Ficar atrás esperando a freada cega da Curva 5", "detail": "Desperdiça a única zona de DRS.", "isCorrect": false },
+          { "id": "rs_18d", "label": "Poupar bateria até a metade da reta", "detail": "Não chega lado a lado antes do ponto de tangência.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Ultrapassagem espetacular na Curva 1 de Portimão (-1.4s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 2, "summary": "Faltou embalo na entrada da Curva 1 (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 10,
+    "id": "cir_10",
+    "name": "GP da Grã-Bretanha",
+    "trackName": "Circuito de Silverstone",
+    "country": "Reino Unido",
+    "totalLaps": 52,
+    "trackLengthKm": 5.891,
+    "baseLapTime": 89.0,
+    "pitLossTime": 21.2,
+    "tireStress": 1.34,
+    "powerSensitivity": 0.62,
+    "aeroSensitivity": 0.86,
+    "rainProbability": 0.44,
+    "characteristics": "Sequência lendária de alta velocidade (Copse, Maggotts, Becketts e Stowe) com forças G extremas e clima britânico imprevisível.",
+    "trackPath": "M 70,185 L 220,185 L 275,165 C 305,152 332,125 322,95 L 298,52 C 282,32 246,34 234,58 L 210,104 C 196,126 172,112 162,88 C 150,62 118,56 96,76 L 56,118 C 42,138 48,185 70,185 Z",
+    "startPoint": { "x": 140, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Frente de Chuva no Setor de Stowe",
+        "category": "Situação Prevista",
+        "description": "Garou levemente apenas nas curvas Copse e Maggotts, mas o Setor 3 ainda está seco.",
+        "options": [
+          { "id": "rs_19a", "label": "Manter os slicks por mais 2 voltas evitando zebras molhadas em Maggotts-Becketts", "detail": "Evita perder 21s num pit precipitado caso a garoa não molhe a pista toda.", "isCorrect": true },
+          { "id": "rs_19b", "label": "Entrar imediatamente para pneu Wet de chuva forte", "detail": "Destrói os pneus Wet no asfalto seco do Setor 3.", "isCorrect": false },
+          { "id": "rs_19c", "label": "Acelerar ao máximo sobre a faixa pintada molhada", "detail": "Risco severo de aquaplanagem em alta velocidade.", "isCorrect": false },
+          { "id": "rs_19d", "label": "Colocar modo Eco nas retas", "detail": "Esfria demais os pneus slicks.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": -2, "summary": "Leitura climática perfeita! Economizou tempo de pista (-1.5s)." },
+        "penalty": { "timeGain": 2.1, "wearDelta": 5, "summary": "Erro de avaliação térmica na garoa (+2.1s)." }
+      },
+      {
+        "title": "Mergulho em Stowe após a Hangar Straight",
+        "category": "Ultrapassagem",
+        "description": "Você sai colado de Maggotts-Becketts e pega o vácuo total na Hangar Straight rumo à Curva Stowe.",
+        "options": [
+          { "id": "rs_20a", "label": "Abrir para o lado externo na entrada de Stowe para fazer a trajetória em V e passar na saída", "detail": "Aproveita o asfalto aderente de fora e ganha a linha interna para a Club.", "isCorrect": true },
+          { "id": "rs_20b", "label": "Jogar para o interno muito cedo sujando os pneus fora do traçado", "detail": "Pneus sujos travam na freada de 290 km/h.", "isCorrect": false },
+          { "id": "rs_20c", "label": "Desligar o DRS antes da placa de 200m", "detail": "Perde velocidade final antes da freada.", "isCorrect": false },
+          { "id": "rs_20d", "label": "Esperar o Setor 1 para tentar em Copse lado a lado", "detail": "Local perigosíssimo com ar sujo.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.3, "wearDelta": 0, "summary": "Ultrapassagem limpa em Stowe (-1.3s)!" },
+        "penalty": { "timeGain": 1.4, "wearDelta": 4, "summary": "Travamento na linha suja de Stowe (+1.4s)." }
+      }
+    ]
+  },
+  {
+    "round": 11,
+    "id": "cir_11",
+    "name": "GP da Áustria",
+    "trackName": "Circuito de Spielberg (Red Bull Ring)",
+    "country": "Áustria",
+    "totalLaps": 71,
+    "trackLengthKm": 4.318,
+    "baseLapTime": 67.2,
+    "pitLossTime": 20.0,
+    "tireStress": 1.06,
+    "powerSensitivity": 0.76,
+    "aeroSensitivity": 0.50,
+    "rainProbability": 0.35,
+    "characteristics": "Volta curtíssima nas montanhas da Estíria com três longas retas em subida, freadas pesadas e limite rigoroso de track limits nas curvas 9 e 10.",
+    "trackPath": "M 75,180 L 235,180 C 260,180 278,162 272,138 L 252,78 C 245,56 268,42 292,50 L 334,68 C 352,76 355,105 335,120 L 298,144 L 185,125 L 130,88 C 106,72 78,86 70,115 L 58,158 C 54,172 62,180 75,180 Z",
+    "startPoint": { "x": 150, "y": 180 },
+    "raceSituations": [
+      {
+        "title": "Aviso de Limites de Pista (Track Limits)",
+        "category": "Dados de Corrida",
+        "description": "Você já recebeu 2 advertências por exceder a linha branca nas Curvas 9 e 10; mais uma gera punição de +5s.",
+        "options": [
+          { "id": "rs_21a", "label": "Antecipar o ponto de tangência em 1 metro nas Curvas 9 e 10 mantendo margem na zebra", "detail": "Elimina risco de punição de 5s com perda mínima.", "isCorrect": true },
+          { "id": "rs_21b", "label": "Manter exatamente a mesma linha agressiva no limite", "detail": "Altíssima probabilidade de tomar +5s de penalidade.", "isCorrect": false },
+          { "id": "rs_21c", "label": "Frear 25m antes nas últimas duas curvas", "detail": "Perde quase 0.5s por volta desnecessariamente.", "isCorrect": false },
+          { "id": "rs_21d", "label": "Ativar modo Push apenas na saída da Curva 10", "detail": "Empurra o carro ainda mais para fora da linha branca.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.5, "wearDelta": -2, "summary": "Sem punições! Ritmo consistente dentro dos limites (-0.5s)." },
+        "penalty": { "timeGain": 5.0, "wearDelta": 0, "summary": "Punição de +5.0s aplicada por limites de pista!" }
+      },
+      {
+        "title": "Batalha Dupla nas Curvas 3 e 4 (Subida)",
+        "category": "Ultrapassagem",
+        "description": "Você tem DRS na subida para a Curva 3 e sabe que o rival terá contra-ataque DRS na reta seguinte rumo à Curva 4.",
+        "options": [
+          { "id": "rs_22a", "label": "Passar na Curva 3 já guardando 30% do ERS para defender a descida até a Curva 4", "detail": "Completa a manobra e impede o troco imediato.", "isCorrect": true },
+          { "id": "rs_22b", "label": "Gastar 100% da bateria na subida da Curva 3", "detail": "Fica sem energia e toma o troco na Curva 4.", "isCorrect": false },
+          { "id": "rs_22c", "label": "Ficar atrás esperando a última volta", "detail": "Perde tempo atrás de um carro mais lento.", "isCorrect": false },
+          { "id": "rs_22d", "label": "Frear tarde por fora na Curva 3 no molhado/sujo", "detail": "Escapa da pista na área de escape.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.3, "wearDelta": 0, "summary": "Passou na 3 e segurou na 4 com gestão de ERS (-1.3s)!" },
+        "penalty": { "timeGain": 1.2, "wearDelta": 2, "summary": "Tomou o contra-ataque na Curva 4 por falta de bateria (+1.2s)." }
+      }
+    ]
+  },
+  {
+    "round": 12,
+    "id": "cir_12",
+    "name": "GP da Bélgica",
+    "trackName": "Circuito de Spa-Francorchamps",
+    "country": "Bélgica",
+    "totalLaps": 44,
+    "trackLengthKm": 7.004,
+    "baseLapTime": 106.5,
+    "pitLossTime": 22.5,
+    "tireStress": 1.18,
+    "powerSensitivity": 0.78,
+    "aeroSensitivity": 0.66,
+    "rainProbability": 0.56,
+    "characteristics": "O circuito mais longo do calendário nas florestas das Ardenas; Eau Rouge/Raidillon, reta Kemmel e microclima onde pode chover em apenas um setor.",
+    "trackPath": "M 75,180 L 145,195 L 185,155 L 250,95 C 275,72 308,68 326,88 L 340,122 C 348,144 322,162 296,154 L 245,138 C 218,130 198,148 182,168 L 138,140 L 92,102 C 68,84 44,108 52,142 L 62,172 C 65,178 70,180 75,180 Z",
+    "startPoint": { "x": 110, "y": 188 },
+    "raceSituations": [
+      {
+        "title": "Duelo na Reta Kemmel após Eau Rouge",
+        "category": "Ultrapassagem",
+        "description": "Você subiu a Raidillon colado na caixa de câmbio do rival com 1.7 km de reta Kemmel pela frente.",
+        "options": [
+          { "id": "rs_23a", "label": "Segurar o vácuo até metade da Kemmel e só então abrir para fora com DRS + ERS", "detail": "Evita ser passado antes da freada da Les Combes e completa com sobra.", "isCorrect": true },
+          { "id": "rs_23b", "label": "Sair do vácuo já no topo da Raidillon", "detail": "Empurra o ar sem DRS suficiente e não ganha velocidade.", "isCorrect": false },
+          { "id": "rs_23c", "label": "Economizar bateria na reta Kemmel", "detail": "Perde a melhor oportunidade de ultrapassagem da pista.", "isCorrect": false },
+          { "id": "rs_23d", "label": "Tentar passar antes da Eau Rouge no meio da curva", "detail": "Risco crítico de acidente em alta velocidade.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.6, "wearDelta": 0, "summary": "Ultrapassagem clássica na Les Combes (-1.6s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 2, "summary": "Saiu do vácuo cedo demais e falhou no ataque (+1.3s)." }
+      },
+      {
+        "title": "Chuva Localizada na Curva Pouhon",
+        "category": "Situação Prevista",
+        "description": "Chove apenas entre Pouhon e Blanchimont (Setor 2), enquanto Setor 1 e 3 seguem completamente secos.",
+        "options": [
+          { "id": "rs_24a", "label": "Manter os pneus atuais e usar marcha extra em Pouhon para controle de tração", "detail": "Pneus intermediários derreteriam nos 4.5 km de pista seca.", "isCorrect": true },
+          { "id": "rs_24b", "label": "Parar imediatamente para colocar pneus de Chuva Forte (Wet)", "detail": "Perde 22s no box e mais 5s por volta no seco.", "isCorrect": false },
+          { "id": "rs_24c", "label": "Ativar modo Push máximo dentro da poça de Pouhon", "detail": "Provoca saída de pista na brita.", "isCorrect": false },
+          { "id": "rs_24d", "label": "Frear no meio da curva Pouhon", "detail": "Desequilibra a traseira no molhado.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.2, "wearDelta": -3, "summary": "Sobreviveu ao microclima sem parada desnecessária (-1.2s)!" },
+        "penalty": { "timeGain": 2.0, "wearDelta": 5, "summary": "Escapou na brita de Pouhon (+2.0s)." }
+      }
+    ]
+  },
+  {
+    "round": 13,
+    "id": "cir_13",
+    "name": "GP da Hungria",
+    "trackName": "Hungaroring (Budapeste)",
+    "country": "Hungria",
+    "totalLaps": 70,
+    "trackLengthKm": 4.381,
+    "baseLapTime": 79.5,
+    "pitLossTime": 21.0,
+    "tireStress": 1.14,
+    "powerSensitivity": 0.42,
+    "aeroSensitivity": 0.88,
+    "rainProbability": 0.25,
+    "characteristics": "Traçado sinuoso e travado ('Mônaco sem muros') com alta demanda de downforce, calor intenso de verão e poucas retas para ultrapassagem.",
+    "trackPath": "M 70,185 L 280,185 C 312,185 328,162 315,138 L 288,95 C 276,78 296,58 318,62 C 338,66 340,44 316,42 L 245,48 L 210,82 L 172,58 C 148,44 124,62 128,88 L 138,132 L 96,115 C 74,106 56,124 58,154 L 62,175 C 63,182 66,185 70,185 Z",
+    "startPoint": { "x": 165, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Estratégia de Undercut no Hungaroring",
+        "category": "Situação Prevista",
+        "description": "Você está preso a 0.8s de um rival lento no miolo travado do Setor 2, mas tem pista livre atrás de você.",
+        "options": [
+          { "id": "rs_25a", "label": "Antecipar o pit em 2 voltas (undercut) e atacar imediatamente com pneu novo na pista livre", "detail": "Em Budapeste, ar limpo com borracha nova rende ~1.8s de vantagem na volta de saída.", "isCorrect": true },
+          { "id": "rs_25b", "label": "Continuar atrás em ar sujo até o fim do stint", "detail": "Superaquece os pneus dianteiros sem conseguir ultrapassar.", "isCorrect": false },
+          { "id": "rs_25c", "label": "Tentar passar por fora na chicane da Curva 6–7", "detail": "Sem espaço na linha suja; risco de saída na brita.", "isCorrect": false },
+          { "id": "rs_25d", "label": "Ativar modo Eco no Setor 2", "detail": "Perde contato com o carro da frente antes da reta.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.6, "wearDelta": -2, "summary": "Undercut cirúrgico no Hungaroring! Ganhou a posição (-1.6s)." },
+        "penalty": { "timeGain": 1.4, "wearDelta": 4, "summary": "Ficou preso em ar sujo perdendo ritmo (+1.4s)." }
+      },
+      {
+        "title": "Cruzada na Curva 1–2 em Budapeste",
+        "category": "Ultrapassagem",
+        "description": "Com DRS aberto na reta dos boxes, o adversário defendeu o interno da Curva 1 deixando a parte externa livre.",
+        "options": [
+          { "id": "rs_26a", "label": "Frear tarde por fora na Curva 1 e segurar o lado interno na descida para a Curva 2", "detail": "A saída em descida favorece quem garante o traçado interno na Curva 2.", "isCorrect": true },
+          { "id": "rs_26b", "label": "Tentar espremer por dentro atrás da linha defensiva", "detail": "Sem ângulo para a freada; trava as rodas.", "isCorrect": false },
+          { "id": "rs_26c", "label": "Desligar ERS antes da placa de 100m", "detail": "Perde emparelhamento antes da tangência.", "isCorrect": false },
+          { "id": "rs_26d", "label": "Subir no limitador de zebra da Curva 1", "detail": "Desequilibra o carro na freada.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.3, "wearDelta": 0, "summary": "Passagem limpa entre a Curva 1 e 2 (-1.3s)!" },
+        "penalty": { "timeGain": 1.2, "wearDelta": 3, "summary": "Ficou sem ângulo na Curva 2 (+1.2s)." }
+      }
+    ]
+  },
+  {
+    "round": 14,
+    "id": "cir_14",
+    "name": "GP da Itália (Monza)",
+    "trackName": "Autódromo Nacional de Monza",
+    "country": "Itália",
+    "totalLaps": 53,
+    "trackLengthKm": 5.793,
+    "baseLapTime": 82.0,
+    "pitLossTime": 23.5,
+    "tireStress": 0.86,
+    "powerSensitivity": 0.90,
+    "aeroSensitivity": 0.24,
+    "rainProbability": 0.16,
+    "characteristics": "O Templo da Velocidade: mais de 75% da volta em aceleração plena, mínima carga aerodinâmica, efeito vácuo decisivo e pit lane mais longo.",
+    "trackPath": "M 65,185 L 295,185 C 325,185 338,162 325,138 L 285,82 C 268,58 238,54 205,62 L 130,82 C 98,90 76,72 64,54 C 52,38 38,52 44,82 L 52,162 C 54,178 58,185 65,185 Z",
+    "startPoint": { "x": 180, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Trem de DRS na Reta dos Boxes",
+        "category": "Ultrapassagem",
+        "description": "Você está em um trem de 4 carros com baixa carga aerodinâmica; todos têm DRS aberto até a Primeira Variante.",
+        "options": [
+          { "id": "rs_27a", "label": "Usar o vácuo duplo e frear 5m mais tarde pelo lado de fora da Variante del Rettifilo", "detail": "Mantém velocidade de contorno para ganhar a tração na Curva Grande.", "isCorrect": true },
+          { "id": "rs_27b", "label": "Dar um mergulho tardio a 3 carros de distância por dentro", "detail": "Sem carga aerodinâmica em Monza, os pneus travam reto.", "isCorrect": false },
+          { "id": "rs_27c", "label": "Puxar modo Eco atrás do trem de DRS", "detail": "É engolido pelos carros de trás na Parabólica.", "isCorrect": false },
+          { "id": "rs_27d", "label": "Cortar os blocos laranjas da chicane", "detail": "Danifica o assoalho e perde velocidade final.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Freada precisa na Variante! Ganhou a posição (-1.4s)." },
+        "penalty": { "timeGain": 1.9, "wearDelta": 4, "summary": "Passou reto na chicane e perdeu tempo (+1.9s)." }
+      },
+      {
+        "title": "Estabilidade na Parabólica (Curva Alboreto)",
+        "category": "Dados de Corrida",
+        "description": "Com asa traseira mínima, o carro está escapando de traseira na entrada da Parabólica com combustível leve.",
+        "options": [
+          { "id": "rs_28a", "label": "Adiantar o balanço de freio 1.5% para a dianteira e soltar o freio suavemente no vértice", "detail": "Garante velocidade máxima de saída para os 1.1 km da reta.", "isCorrect": true },
+          { "id": "rs_28b", "label": "Jogar balanço de freio para trás", "detail": "Faz a traseira rodar na entrada da Parabólica.", "isCorrect": false },
+          { "id": "rs_28c", "label": "Frear até o ápice com pressão total", "detail": "Mata a velocidade mínima na saída para a reta.", "isCorrect": false },
+          { "id": "rs_28d", "label": "Subir na zebra externa molhada", "detail": "Perda de aderência e limite de pista.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": -3, "summary": "Saída voadora da Parabólica (-0.8s e -3% desgaste)." },
+        "penalty": { "timeGain": 1.3, "wearDelta": 4, "summary": "Correção na Parabólica custou velocidade na reta (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 15,
+    "id": "cir_15",
+    "name": "GP da Espanha (Madrid)",
+    "trackName": "Circuito de Madring (IFEMA Madrid)",
+    "country": "Espanha",
+    "totalLaps": 57,
+    "trackLengthKm": 5.414,
+    "baseLapTime": 87.5,
+    "pitLossTime": 21.5,
+    "tireStress": 1.16,
+    "powerSensitivity": 0.68,
+    "aeroSensitivity": 0.74,
+    "rainProbability": 0.12,
+    "characteristics": "Novo circuito híbrido urbano de 22 curvas em Madrid com destaque para a curva inclinada 'La Monumental' (24% de inclinação) e fortes freadas entre os pavilhões da IFEMA.",
+    "trackPath": "M 70,188 L 285,188 C 325,188 345,154 328,122 C 314,96 286,98 265,80 L 245,50 C 228,36 196,42 182,66 L 154,112 L 116,74 C 92,52 62,68 56,104 L 50,162 C 49,178 58,188 70,188 Z",
+    "startPoint": { "x": 170, "y": 188 },
+    "raceSituations": [
+      {
+        "title": "Carga Lateral na Curva Inclinada 'La Monumental'",
+        "category": "Dados de Corrida",
+        "description": "A inclinação de 24% de La Monumental gera compressão vertical intensa, aquecendo o pneu dianteiro direito e exigindo atenção ao fundo do assoalho.",
+        "options": [
+          { "id": "rs_29a", "label": "Usar traçado médio-alto no banking para reduzir o ângulo de esterçamento na saída", "detail": "Aproveita a inclinação para manter velocidade de contorno com menos desgaste lateral.", "isCorrect": true },
+          { "id": "rs_29b", "label": "Raspar a linha interna baixa em velocidade máxima", "detail": "Aumenta o atrito do assoalho e sobrecarrega o pneu dianteiro.", "isCorrect": false },
+          { "id": "rs_29c", "label": "Frear bruscamente no meio da inclinação", "detail": "Transfere peso de forma abrupta e desestabiliza a traseira.", "isCorrect": false },
+          { "id": "rs_29d", "label": "Ativar modo Push em marcha curta na saída", "detail": "Causa patinagem traseira na transição para o plano.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -5, "summary": "Traçado perfeito em La Monumental (-0.9s e -5% desgaste)!" },
+        "penalty": { "timeGain": 1.5, "wearDelta": 6, "summary": "Excesso de carga no banking degradou os pneus (+1.5s)." }
+      },
+      {
+        "title": "Ataque nos Pavilhões da IFEMA (Setor 3)",
+        "category": "Ultrapassagem",
+        "description": "Você saiu embalado após a seção rápida e tem DRS rumo à freada pesada antes do trecho urbano da IFEMA.",
+        "options": [
+          { "id": "rs_30a", "label": "Usar Overtake nos últimos 300m da reta e conquistar o vértice interno antes do muro", "detail": "Garante a preferência na sequência travada final.", "isCorrect": true },
+          { "id": "rs_30b", "label": "Frear tarde por fora no asfalto sujo", "detail": "Sem aderência na linha externa próximo às barreiras.", "isCorrect": false },
+          { "id": "rs_30c", "label": "Poupar bateria na zona de DRS", "detail": "Não consegue completar a passagem antes da curva de 90°.", "isCorrect": false },
+          { "id": "rs_30d", "label": "Tentar passar nas chicanes estreitas do Setor 1", "detail": "Trecho de fila única sem espaço lateral.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.3, "wearDelta": 0, "summary": "Ultrapassagem cirúrgica na IFEMA (-1.3s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 2, "summary": "Faltou espaço na linha externa (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 16,
+    "id": "cir_16",
+    "name": "GP do Azerbaijão",
+    "trackName": "Circuito Urbano de Baku",
+    "country": "Azerbaijão",
+    "totalLaps": 51,
+    "trackLengthKm": 6.003,
+    "baseLapTime": 104.5,
+    "pitLossTime": 20.8,
+    "tireStress": 0.94,
+    "powerSensitivity": 0.80,
+    "aeroSensitivity": 0.52,
+    "rainProbability": 0.10,
+    "characteristics": "Mistura radical entre a reta de 2.2 km à beira do Mar Cáspio e a seção medieval estreitíssima da Curva 8 (Castelo); altíssima chance de Bandeira Vermelha.",
+    "trackPath": "M 55,190 L 325,190 L 340,150 L 295,150 L 295,95 L 245,95 L 245,55 L 175,55 L 145,88 L 105,88 L 95,138 L 60,145 L 55,190 Z",
+    "startPoint": { "x": 195, "y": 190 },
+    "raceSituations": [
+      {
+        "title": "Freada da Curva 1 após Reta de 2.2 km",
+        "category": "Ultrapassagem",
+        "description": "A 340 km/h na reta principal, dois carros disputam à frente na entrada da Curva 1.",
+        "options": [
+          { "id": "rs_31a", "label": "Deixar os dois da frente brigarem, frear limpo e cruzar por dentro na saída da Curva 1", "detail": "Aproveita o erro de tração dos dois rumo à Curva 2.", "isCorrect": true },
+          { "id": "rs_31b", "label": "Tentar passar os dois juntos por dentro em tripla fila", "detail": "Freada suja termina na área de escape da Curva 1.", "isCorrect": false },
+          { "id": "rs_31c", "label": "Tirar o pé no meio da reta principal", "detail": "Perde vácuo e é atacado por trás.", "isCorrect": false },
+          { "id": "rs_31d", "label": "Colar no muro direito sem ângulo para a Curva 1", "detail": "Ângulo fechado mata a aceleração até a Curva 2.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.7, "wearDelta": 0, "summary": "Dupla ultrapassagem inteligente na saída da Curva 1 (-1.7s)!" },
+        "penalty": { "timeGain": 2.2, "wearDelta": 4, "summary": "Teve que usar a área de escape na Curva 1 (+2.2s)." }
+      },
+      {
+        "title": "Passagem pelo Gargalo do Castelo (Curvas 8–10)",
+        "category": "Dados de Corrida",
+        "description": "Os pneus dianteiros estão esfriando na longa reta de 2.2 km, causando falta de mordida logo na Curva 8 (7.6m de largura).",
+        "options": [
+          { "id": "rs_32a", "label": "Dar leve pressão de freio na freada da Curva 3 e 7 para transferir calor às rodas dianteiras", "detail": "Garante aderência imediata na curva mais estreita do campeonato.", "isCorrect": true },
+          { "id": "rs_32b", "label": "Entrar mais rápido no Castelo esperando o pneu aquecer no meio", "detail": "Risco grave de bater no muro medieval.", "isCorrect": false },
+          { "id": "rs_32c", "label": "Abrir 100% os dutos de freio dianteiros", "detail": "Esfria ainda mais as rodas dianteiras na reta.", "isCorrect": false },
+          { "id": "rs_32d", "label": "Desligar regeneração MGU-K", "detail": "Reduz carga disponível para a reta.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": -2, "summary": "Temperatura frontal ideal na seção do Castelo (-0.8s)." },
+        "penalty": { "timeGain": 1.6, "wearDelta": 3, "summary": "Raspou o muro na Curva 8 com pneu frio (+1.6s)." }
+      }
+    ]
+  },
+  {
+    "round": 17,
+    "id": "cir_17",
+    "name": "GP da Turquia",
+    "trackName": "Istanbul Park",
+    "country": "Turquia",
+    "totalLaps": 58,
+    "trackLengthKm": 5.338,
+    "baseLapTime": 86.2,
+    "pitLossTime": 21.8,
+    "tireStress": 1.32,
+    "powerSensitivity": 0.66,
+    "aeroSensitivity": 0.82,
+    "rainProbability": 0.24,
+    "characteristics": "Circuito anti-horário veloz famoso pela lendária Curva 8 de quatro ápices em altíssima velocidade, exigindo máxima resistência do pneu dianteiro direito.",
+    "trackPath": "M 80,185 L 265,185 C 305,185 332,162 325,132 C 318,100 284,82 248,92 L 210,104 L 182,58 C 168,38 134,38 110,54 C 76,76 58,108 58,148 C 58,170 66,185 80,185 Z",
+    "startPoint": { "x": 165, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Estresse Extremo na Curva 8 (4 Ápices)",
+        "category": "Dados de Corrida",
+        "description": "Em circuito anti-horário, a longa Curva 8 submete o pneu dianteiro direito a mais de 4.5G por 5 segundos seguidos.",
+        "options": [
+          { "id": "rs_33a", "label": "Aliviar 3% o acelerador entre o 2º e 3º ápice e evitar as zebras externas na saída", "detail": "Salva a estrutura do pneu dianteiro direito mantendo velocidade na reta oposta.", "isCorrect": true },
+          { "id": "rs_33b", "label": "Forçar direção fechada nos 4 ápices em modo Push total", "detail": "Superaquece e destrói o ombro do pneu dianteiro direito.", "isCorrect": false },
+          { "id": "rs_33c", "label": "Mover balanço de freio 3% para dianteira", "detail": "Aumenta desgaste térmico frontal nas freadas seguintes.", "isCorrect": false },
+          { "id": "rs_33d", "label": "Pressionar Overtake durante toda a Curva 8", "detail": "Aumenta velocidade lateral sem ganho real antes da reta.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -7, "summary": "Curva 8 dominada com desgaste controlado (-0.9s e -7% desgaste)!" },
+        "penalty": { "timeGain": 1.6, "wearDelta": 8, "summary": "Degradação severa no dianteiro direito (+1.6s e +8% desgaste)." }
+      },
+      {
+        "title": "Freada Pesada da Curva 12 após Reta Oposta",
+        "category": "Ultrapassagem",
+        "description": "Após a Curva 8 e a reta oposta em descida, você chega em vácuo total com DRS aberto para o hairpin da Curva 12.",
+        "options": [
+          { "id": "rs_34a", "label": "Abrir para fora na freada da Curva 12 e fazer a cruzada para ter o interno na Curva 13", "detail": "Garante tração na sequência final evitando o contra-ataque.", "isCorrect": true },
+          { "id": "rs_34b", "label": "Mergulhar cedo demais pela parte suja interna", "detail": "Travamento longo faz passar reto na área de escape.", "isCorrect": false },
+          { "id": "rs_34c", "label": "Economizar bateria na reta oposta", "detail": "Fica longe demais para o ataque na Curva 12.", "isCorrect": false },
+          { "id": "rs_34d", "label": "Tentar passar na freada rápida da Curva 11", "detail": "Curva de alta velocidade sem espaço seguro.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Cruzada limpa na Curva 12–13 (-1.4s)!" },
+        "penalty": { "timeGain": 1.4, "wearDelta": 3, "summary": "Travamento na Curva 12 comprometeu o Setor 3 (+1.4s)." }
+      }
+    ]
+  },
+  {
+    "round": 18,
+    "id": "cir_18",
+    "name": "GP de Singapura",
+    "trackName": "Circuito Noturno de Marina Bay",
+    "country": "Singapura",
+    "totalLaps": 62,
+    "trackLengthKm": 4.940,
+    "baseLapTime": 96.5,
+    "pitLossTime": 25.5,
+    "tireStress": 1.15,
+    "powerSensitivity": 0.40,
+    "aeroSensitivity": 0.80,
+    "rainProbability": 0.32,
+    "characteristics": "Corrida noturna úmida e exaustiva com 19 curvas, altíssima temperatura de freios e o pit lane mais demorado da temporada.",
+    "trackPath": "M 70,185 L 255,185 L 295,165 L 335,140 C 348,125 335,102 315,108 L 285,122 L 265,75 L 205,60 L 175,92 L 135,70 L 88,82 L 72,125 L 55,155 C 50,172 58,185 70,185 Z",
+    "startPoint": { "x": 160, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Gestão Térmica no Calor Noturno (25.5s de Pit)",
+        "category": "Dados de Corrida",
+        "description": "Com o pit stop mais caro do ano (25.5s), estender o stint é vital, mas os freios e pneus traseiros estão no limite.",
+        "options": [
+          { "id": "rs_35a", "label": "Adotar lift-and-coast leve nas retas curtas antes das freadas de 90°", "detail": "Economiza combustível, resfria freios e evita degradação traseira.", "isCorrect": true },
+          { "id": "rs_35b", "label": "Ativar modo Push para forçar uma parada extra", "detail": "Perder 25.5s num pit extra custa 6 posições em Singapura.", "isCorrect": false },
+          { "id": "rs_35c", "label": "Acelerar forte sobre as linhas pintadas de rua", "detail": "Patinagem destrói os pneus traseiros.", "isCorrect": false },
+          { "id": "rs_35d", "label": "Seguir a 0.3s do carro da frente em ar quente por 10 voltas", "detail": "Superaquece o motor e os freios sem chance real de passar.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -7, "summary": "Stint estendido com mestre controle térmico (-0.9s e -7% desgaste)." },
+        "penalty": { "timeGain": 1.6, "wearDelta": 8, "summary": "Desgaste traseiro explodiu na umidade de Singapura (+1.6s)." }
+      },
+      {
+        "title": "Oportunidade Pós-Ponte Anderson",
+        "category": "Ultrapassagem",
+        "description": "O carro à frente errou a saída da Curva 13 e saiu lento na reta da Esplanade rumo à Curva 14.",
+        "options": [
+          { "id": "rs_36a", "label": "Acionar Overtake e assumir o lado interno antes da freada da Curva 14", "detail": "Passagem decisiva antes do trecho sinuoso final.", "isCorrect": true },
+          { "id": "rs_36b", "label": "Esperar até o Setor 3 para tentar passar", "detail": "Sem pontos de ultrapassagem após a Curva 14.", "isCorrect": false },
+          { "id": "rs_36c", "label": "Mudar para modo Eco para guardar bateria", "detail": "Perde a janela criada pelo erro do adversário.", "isCorrect": false },
+          { "id": "rs_36d", "label": "Frear por fora no asfalto empoeirado da Curva 14", "detail": "Fica sem aderência e escorrega para o escape.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Passagem certeira na Curva 14 (-1.4s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 2, "summary": "Perdeu a chance única da volta (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 19,
+    "id": "cir_19",
+    "name": "GP dos Estados Unidos",
+    "trackName": "Circuito das Américas (COTA - Austin)",
+    "country": "EUA",
+    "totalLaps": 56,
+    "trackLengthKm": 5.513,
+    "baseLapTime": 96.2,
+    "pitLossTime": 21.6,
+    "tireStress": 1.24,
+    "powerSensitivity": 0.66,
+    "aeroSensitivity": 0.78,
+    "rainProbability": 0.20,
+    "characteristics": "Subida íngreme para a Curva 1, esses velozes no Setor 1, longa reta oposta até a Curva 12 e asfalto ondulado que exige controle de desgaste.",
+    "trackPath": "M 75,185 L 250,185 L 295,140 C 315,120 342,102 332,76 C 322,52 292,52 272,70 L 235,105 L 185,55 C 165,42 132,52 124,78 L 112,115 L 78,108 C 54,104 46,136 56,162 C 61,176 66,185 75,185 Z",
+    "startPoint": { "x": 155, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Múltiplas Linhas na Subida da Curva 1 (COTA)",
+        "category": "Ultrapassagem",
+        "description": "Você pegou vácuo na subida de 41 metros rumo à larguíssima Curva 1 de Austin, onde o rival fechou o meio da pista.",
+        "options": [
+          { "id": "rs_37a", "label": "Frear tarde pelo lado externo largo e cruzar por dentro na descida para os Esses", "detail": "Usa a largura única da Curva 1 para sair com mais velocidade rumo à Curva 2.", "isCorrect": true },
+          { "id": "rs_37b", "label": "Forçar por dentro da zebra alta inclinado", "detail": "O carro quica nas ondulações e trava as rodas.", "isCorrect": false },
+          { "id": "rs_37c", "label": "Recuar e tentar passar no meio dos Esses (Curvas 3–6)", "detail": "Impossível passar lado a lado no Setor 1 de alta.", "isCorrect": false },
+          { "id": "rs_37d", "label": "Cortar o ERS antes do topo da subida", "detail": "Perde momento no aclive íngreme.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": 0, "summary": "Cruzada clássica na Curva 1 de Austin (-1.5s)!" },
+        "penalty": { "timeGain": 1.4, "wearDelta": 3, "summary": "Travou nas ondulações da Curva 1 (+1.4s)." }
+      },
+      {
+        "title": "Ondulações e Degradação Térmica no Setor 3",
+        "category": "Dados de Corrida",
+        "description": "Os pneus traseiros estão aquecendo nas curvas longas à direita (Curvas 16–18) devido às ondulações do asfalto.",
+        "options": [
+          { "id": "rs_38a", "label": "Usar traçado ligeiramente mais redondo na Curva 17 e modular o acelerador na saída da 19", "detail": "Evita patinagem nos bumps mantendo ritmo forte até a reta principal.", "isCorrect": true },
+          { "id": "rs_38b", "label": "Subir forte na zebra externa da Curva 19", "detail": "Excede track limits e castiga o assoalho.", "isCorrect": false },
+          { "id": "rs_38c", "label": "Ativar modo Push em todas as curvas lentas do Setor 3", "detail": "Superaquece os pneus traseiros em 2 voltas.", "isCorrect": false },
+          { "id": "rs_38d", "label": "Jogar balanço de freio 3% para trás", "detail": "Faz a traseira escapar na freada da Curva 12.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": -6, "summary": "Pneus preservados nas ondulações de COTA (-0.8s e -6% desgaste)." },
+        "penalty": { "timeGain": 1.5, "wearDelta": 7, "summary": "Patinagem no Setor 3 derrubou o ritmo (+1.5s)." }
+      }
+    ]
+  },
+  {
+    "round": 20,
+    "id": "cir_20",
+    "name": "GP do México",
+    "trackName": "Autódromo Hermanos Rodríguez (Cidade do México)",
+    "country": "México",
+    "totalLaps": 71,
+    "trackLengthKm": 4.304,
+    "baseLapTime": 78.8,
+    "pitLossTime": 22.0,
+    "tireStress": 0.96,
+    "powerSensitivity": 0.76,
+    "aeroSensitivity": 0.64,
+    "rainProbability": 0.16,
+    "characteristics": "A 2.240m de altitude, o ar rarefeito reduz o arrasto e exige refrigeração máxima de motor e freios após a reta de 1.2 km e o miolo do Foro Sol.",
+    "trackPath": "M 65,185 L 305,185 C 330,185 342,162 332,140 L 305,82 C 292,58 265,54 240,68 L 195,95 L 152,70 C 128,56 98,68 92,96 L 82,142 L 58,155 C 48,166 52,185 65,185 Z",
+    "startPoint": { "x": 180, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Refrigeração no Ar Rarefeito (2.240m de Altitude)",
+        "category": "Dados de Corrida",
+        "description": "Com 23% menos densidade de ar, a temperatura da Unidade de Potência e dos freios subiu ao limite andando no vácuo.",
+        "options": [
+          { "id": "rs_39a", "label": "Sair do vácuo nas retas curtas quando não estiver atacando e aplicar leve lift-and-coast antes da Curva 1", "detail": "Derruba a temperatura do motor e dos discos sem perder posição.", "isCorrect": true },
+          { "id": "rs_39b", "label": "Ficar colado a 0.2s da caixa de câmbio por várias voltas seguidas", "detail": "Superaquece o motor rapidamente e força redução de potência.", "isCorrect": false },
+          { "id": "rs_39c", "label": "Manter modo Push contínuo na reta de 1.2 km sem chance de ataque", "detail": "Frita os freios na freada de 350 km/h.", "isCorrect": false },
+          { "id": "rs_39d", "label": "Frear tarde no miolo do Foro Sol", "detail": "Sem carga aerodinâmica no ar fino, trava as rodas dianteiras.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.7, "wearDelta": -5, "summary": "Temperaturas sob controle na altitude (-0.7s e -5% desgaste)." },
+        "penalty": { "timeGain": 1.6, "wearDelta": 5, "summary": "Superaquecimento obrigou a cortar ritmo (+1.6s)." }
+      },
+      {
+        "title": "Vácuo Gigante na Reta Principal (1.2 km)",
+        "category": "Ultrapassagem",
+        "description": "Você saiu bem da última curva (Peraltada) e entrou na longa reta dos boxes com vácuo e DRS rumo à Curva 1.",
+        "options": [
+          { "id": "rs_40a", "label": "Aproveitar o vácuo até a marca de 250m, abrir para dentro com Overtake e frear limpo para o S da Curva 1–2", "detail": "Garante o lado interno na freada de mais de 340 km/h.", "isCorrect": true },
+          { "id": "rs_40b", "label": "Sair do vácuo logo na saída da última curva", "detail": "Sem vácuo no ar fino, não ganha velocidade suficiente.", "isCorrect": false },
+          { "id": "rs_40c", "label": "Tentar passar pelo gramado interno da Curva 2", "detail": "Corta a chicane e perde tempo devolvendo a posição.", "isCorrect": false },
+          { "id": "rs_40d", "label": "Mudar para modo Eco na reta principal", "detail": "Fica sem velocidade final contra o rival.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": 0, "summary": "Ultrapassagem perfeita na Curva 1 do México (-1.5s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 3, "summary": "Saiu do vácuo cedo e falhou na freada (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 21,
+    "id": "cir_21",
+    "name": "GP de São Paulo",
+    "trackName": "Autódromo de Interlagos (São Paulo)",
+    "country": "Brasil",
+    "totalLaps": 71,
+    "trackLengthKm": 4.309,
+    "baseLapTime": 72.0,
+    "pitLossTime": 20.5,
+    "tireStress": 1.14,
+    "powerSensitivity": 0.62,
+    "aeroSensitivity": 0.60,
+    "rainProbability": 0.45,
+    "characteristics": "Circuito anti-horário ondulado com S do Senna, Subida dos Boxes e miolo técnico; palco clássico de ultrapassagens e reviravoltas climáticas.",
+    "trackPath": "M 85,185 L 250,145 C 285,136 315,118 320,90 C 324,62 292,45 262,55 L 205,76 C 182,84 176,108 192,124 C 206,138 188,158 164,148 L 122,126 C 98,114 78,132 72,155 L 66,174 C 63,184 72,188 85,185 Z",
+    "startPoint": { "x": 165, "y": 165 },
+    "raceSituations": [
+      {
+        "title": "Duelo no S do Senna e Reta Oposta",
+        "category": "Ultrapassagem",
+        "description": "Você colocou por fora no S do Senna, sabendo que a segunda zona de DRS começa logo após a Curva do Sol.",
+        "options": [
+          { "id": "rs_41a", "label": "Aceitar ficar por fora na Curva 1 para ter a linha interna na Curva 2 e sair colado na Reta Oposta", "detail": "Aplica o golpe final com DRS na freada da Descida do Lago (Curva 4).", "isCorrect": true },
+          { "id": "rs_41b", "label": "Fechar o volante na Curva 1 sem espaço", "detail": "Toque lateral no S do Senna prejudica os dois carros.", "isCorrect": false },
+          { "id": "rs_41c", "label": "Desistir da linha na Curva do Sol e tirar o pé", "detail": "Perde o embalo para a Reta Oposta.", "isCorrect": false },
+          { "id": "rs_41d", "label": "Usar modo Eco na Subida dos Boxes", "detail": "Chega longe demais na freada da Curva 1.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": 0, "summary": "Golpe de mestre no S do Senna + Descida do Lago (-1.5s)!" },
+        "penalty": { "timeGain": 1.4, "wearDelta": 3, "summary": "Perdeu tração na Curva do Sol (+1.4s)." }
+      },
+      {
+        "title": "Nuvens Pesadas sobre o Setor 2 (Laranjinha/Pinheirinho)",
+        "category": "Situação Prevista",
+        "description": "A temperatura do asfalto caiu 7°C em 3 voltas e a pista anti-horária está esfriando o pneu dianteiro direito.",
+        "options": [
+          { "id": "rs_42a", "label": "Aumentar ritmo levemente na Ferradura e Mergulho para manter temperatura no eixo dianteiro", "detail": "Evita graining frio mantendo a janela de aderência.", "isCorrect": true },
+          { "id": "rs_42b", "label": "Reduzir para modo Eco enquanto a pista esfria", "detail": "Pneus esfriam abaixo de 75°C e perdem todo o grip.", "isCorrect": false },
+          { "id": "rs_42c", "label": "Parar imediatamente para pneus de chuva sem chuva na pista", "detail": "Desperdício de 20.5s no pit lane.", "isCorrect": false },
+          { "id": "rs_42d", "label": "Cortar a zebra molhada da Junção", "detail": "Risco de rodar na subida dos boxes.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.8, "wearDelta": -3, "summary": "Pneus mantidos na temperatura ideal (-0.8s e -3% desgaste)." },
+        "penalty": { "timeGain": 1.5, "wearDelta": 4, "summary": "Pneu frio causou saída de frente no miolo (+1.5s)." }
+      }
+    ]
+  },
+  {
+    "round": 22,
+    "id": "cir_22",
+    "name": "GP de Las Vegas",
+    "trackName": "Circuito da Las Vegas Strip",
+    "country": "EUA",
+    "totalLaps": 50,
+    "trackLengthKm": 6.201,
+    "baseLapTime": 94.5,
+    "pitLossTime": 21.0,
+    "tireStress": 0.90,
+    "powerSensitivity": 0.88,
+    "aeroSensitivity": 0.28,
+    "rainProbability": 0.05,
+    "characteristics": "Corrida noturna no frio do deserto com a gigantesca reta da Strip de 1.9 km a 345 km/h; aquecimento de pneus e vácuo dominam a estratégia.",
+    "trackPath": "M 65,180 L 320,180 C 345,180 352,158 338,140 L 295,95 L 250,95 L 240,60 C 232,45 198,42 175,52 L 95,88 C 68,100 54,128 56,160 C 57,174 60,180 65,180 Z",
+    "startPoint": { "x": 185, "y": 180 },
+    "raceSituations": [
+      {
+        "title": "Frio Noturno na Las Vegas Strip (13°C)",
+        "category": "Dados de Corrida",
+        "description": "Após a reta de 1.9 km da Strip, os pneus dianteiros chegam gelados na freada pesada da Curva 14.",
+        "options": [
+          { "id": "rs_43a", "label": "Aplicar leve pressão de freio na metade final da Strip e frear 8m antes com progressão", "detail": "Transfere calor aos pneus evitando travamento no asfalto frio.", "isCorrect": true },
+          { "id": "rs_43b", "label": "Frear no último metro possível com pneu congelado", "detail": "Travamento imediato e flat-spot no pneu dianteiro.", "isCorrect": false },
+          { "id": "rs_43c", "label": "Usar modo Eco em toda a reta da Strip", "detail": "Vira presa fácil para qualquer carro com DRS.", "isCorrect": false },
+          { "id": "rs_43d", "label": "Mover todo o balanço de freio para trás", "detail": "Traseira trava na freada de 340 km/h.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -4, "summary": "Sem flat-spots no frio de Vegas (-0.9s e -4% desgaste)." },
+        "penalty": { "timeGain": 2.0, "wearDelta": 8, "summary": "Flat-spot severo na Curva 14 (+2.0s e +8% desgaste)." }
+      },
+      {
+        "title": "Ataque Triplo na Strip",
+        "category": "Ultrapassagem",
+        "description": "Você entra na Las Vegas Strip a 0.5s do rival com DRS e bateria em 85%.",
+        "options": [
+          { "id": "rs_44a", "label": "Usar vácuo até os 1100m, abrir para a direita com Overtake e defender o interno da Curva 14", "detail": "Completa a ultrapassagem antes da freada com linha defensiva garantida.", "isCorrect": true },
+          { "id": "rs_44b", "label": "Passar cedo demais no início da reta", "detail": "Dá vácuo e DRS de volta para o rival na segunda metade da Strip.", "isCorrect": false },
+          { "id": "rs_44c", "label": "Guardar toda a bateria para a reta dos boxes", "detail": "A reta dos boxes é curta demais para passar.", "isCorrect": false },
+          { "id": "rs_44d", "label": "Tentar passar por fora na Curva 12 antes da Strip", "detail": "Perde tração para a reta principal.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": 0, "summary": "Timing perfeito na Strip! Ultrapassagem consolidada (-1.5s)." },
+        "penalty": { "timeGain": 1.2, "wearDelta": 2, "summary": "Passou cedo demais e tomou o troco antes da Curva 14 (+1.2s)." }
+      }
+    ]
+  },
+  {
+    "round": 23,
+    "id": "cir_23",
+    "name": "GP do Qatar",
+    "trackName": "Circuito Internacional de Lusail",
+    "country": "Qatar",
+    "totalLaps": 57,
+    "trackLengthKm": 5.419,
+    "baseLapTime": 82.8,
+    "pitLossTime": 22.8,
+    "tireStress": 1.36,
+    "powerSensitivity": 0.64,
+    "aeroSensitivity": 0.84,
+    "rainProbability": 0,
+    "noRain": true,
+    "characteristics": "Traçado noturno ultra-veloz no deserto com curvas contínuas de alta carga lateral (Curvas 12–14) que submetem o pneu dianteiro esquerdo a estresse extremo. Clima árido do Oriente Médio: 0% de chance de chuva — corrida 100% seca.",
+    "trackPath": "M 70,190 L 295,190 C 328,190 345,165 335,135 C 325,105 292,98 265,110 L 230,126 C 210,134 195,112 208,92 C 220,72 195,48 165,52 L 105,62 C 74,68 56,95 54,132 L 52,170 C 52,184 58,190 70,190 Z",
+    "startPoint": { "x": 175, "y": 190 },
+    "raceSituations": [
+      {
+        "title": "Limite Estrutural nas Curvas 12–14 de Lusail",
+        "category": "Dados de Corrida",
+        "description": "A sequência tripla à direita em alta velocidade (Curvas 12–14) levou a temperatura e o desgaste do pneu dianteiro esquerdo à zona crítica.",
+        "options": [
+          { "id": "rs_45a", "label": "Evitar as zebras piramidais internas nas Curvas 12–14 e gerenciar leve lift na entrada da 12", "detail": "Protege a carcaça contra cortes e estende o stint em ritmo competitivo.", "isCorrect": true },
+          { "id": "rs_45b", "label": "Atacar todas as zebras internas no limite de pista", "detail": "Vibração severa nas zebras eleva risco de furo.", "isCorrect": false },
+          { "id": "rs_45c", "label": "Ativar modo Push máximo nas Curvas 12–14", "detail": "Esgota o pneu dianteiro esquerdo 4 voltas antes da janela.", "isCorrect": false },
+          { "id": "rs_45d", "label": "Jogar balanço de freio 3% para dianteira", "detail": "Aumenta carga frontal na freada da Curva 1.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -8, "summary": "Estrutura do dianteiro esquerdo intacta em Lusail (-0.9s e -8% desgaste)!" },
+        "penalty": { "timeGain": 1.8, "wearDelta": 9, "summary": "Desgaste severo nas Curvas 12–14 (+1.8s e +9% desgaste)." }
+      },
+      {
+        "title": "Ataque Tardio na Reta dos Boxes de Lusail",
+        "category": "Ultrapassagem",
+        "description": "Você saiu colado da Curva 16 e tem a reta principal de 1.06 km com DRS aberto rumo à Curva 1.",
+        "options": [
+          { "id": "rs_46a", "label": "Manter o vácuo até a passarela, abrir para fora com Overtake e contornar largo para cruzar na Curva 2", "detail": "Aproveita a pista larga de Lusail mantendo alta velocidade mínima.", "isCorrect": true },
+          { "id": "rs_46b", "label": "Frear tarde demais pelo lado sujo de fora na areia do deserto", "detail": "Sem aderência fora do traçado emborrachado.", "isCorrect": false },
+          { "id": "rs_46c", "label": "Poupar bateria na reta principal", "detail": "Única zona clara de ultrapassagem do circuito desperdiçada.", "isCorrect": false },
+          { "id": "rs_46d", "label": "Tentar passar por fora na Curva 13 de alta", "detail": "Ar sujo tira carga dianteira e empurra para fora da pista.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.4, "wearDelta": 0, "summary": "Ultrapassagem firme na Curva 1 de Lusail (-1.4s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 3, "summary": "Escapou na areia fora do traçado (+1.3s)." }
+      }
+    ]
+  },
+  {
+    "round": 24,
+    "id": "cir_24",
+    "name": "GP de Abu Dhabi",
+    "trackName": "Circuito de Yas Marina",
+    "country": "Emirados Árabes",
+    "totalLaps": 58,
+    "trackLengthKm": 5.281,
+    "baseLapTime": 87.0,
+    "pitLossTime": 21.4,
+    "tireStress": 1.04,
+    "powerSensitivity": 0.66,
+    "aeroSensitivity": 0.64,
+    "rainProbability": 0,
+    "noRain": true,
+    "characteristics": "Grande final do campeonato do pôr do sol à noite; duas longas retas de DRS no Setor 2 e setor travado técnico sob o hotel na baía. Clima árido do Oriente Médio: 0% de chance de chuva — corrida 100% seca.",
+    "trackPath": "M 70,185 L 285,185 C 315,185 332,165 325,138 L 302,82 C 292,58 265,52 242,64 L 185,95 C 165,105 142,88 128,68 C 114,48 86,52 76,76 L 56,140 C 48,165 55,185 70,185 Z",
+    "startPoint": { "x": 165, "y": 185 },
+    "raceSituations": [
+      {
+        "title": "Jogo Duplo de DRS (Curva 6 vs Curva 9)",
+        "category": "Ultrapassagem",
+        "description": "Em Yas Marina, quem passa na freada da Curva 6 muitas vezes toma o troco na segunda zona de DRS rumo à Curva 9.",
+        "options": [
+          { "id": "rs_47a", "label": "Fazer a ultrapassagem na freada da Curva 9 (segunda zona de DRS) usando reserva de ERS", "detail": "Não dá chance de contra-ataque imediato ao rival.", "isCorrect": true },
+          { "id": "rs_47b", "label": "Gastar toda a bateria na Curva 6 sem cobertura para a Curva 9", "detail": "O rival abre DRS logo em seguida e recupera o lugar.", "isCorrect": false },
+          { "id": "rs_47c", "label": "Tentar passar sob o hotel na Curva 12", "detail": "Trecho estreito onde só cabe um carro no traçado ideal.", "isCorrect": false },
+          { "id": "rs_47d", "label": "Mudar para modo Eco nas duas retas", "detail": "Fica preso atrás do rival pelo resto do stint.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -1.5, "wearDelta": 0, "summary": "Estratégia inteligente na Curva 9 garantiu a posição (-1.5s)!" },
+        "penalty": { "timeGain": 1.3, "wearDelta": 2, "summary": "Passou na 6 e levou o troco na 9 (+1.3s)." }
+      },
+      {
+        "title": "Evolução da Pista ao Anoitecer",
+        "category": "Dados de Corrida",
+        "description": "Com o cair da noite em Yas Marina, o asfalto esfriou 8°C e os pneus ganharam aderência extra no Setor 3.",
+        "options": [
+          { "id": "rs_48a", "label": "Acelerar mais cedo na saída da Curva 14 e usar ritmo firme para estender a vantagem", "detail": "Aproveita o grip extra noturno sem superaquecer a borracha.", "isCorrect": true },
+          { "id": "rs_48b", "label": "Manter exatamente a mesma freada conservadora do início da prova", "detail": "Deixa 0.4s por volta na mesa.", "isCorrect": false },
+          { "id": "rs_48c", "label": "Entrar no box sem necessidade com pneus em 40%", "detail": "Perde 21.4s à toa.", "isCorrect": false },
+          { "id": "rs_48d", "label": "Reduzir carga do motor para Eco no fim", "detail": "Entrega terreno aos adversários atrás.", "isCorrect": false }
+        ],
+        "reward": { "timeGain": -0.9, "wearDelta": -2, "summary": "Aproveitou a evolução noturna da pista (-0.9s)!" },
+        "penalty": { "timeGain": 1.1, "wearDelta": 2, "summary": "Ritmo conservador perdeu terreno na fase final (+1.1s)." }
+      }
+    ]
+  }
+]

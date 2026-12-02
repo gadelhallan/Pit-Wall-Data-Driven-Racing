@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "tel_01",
+    "title": "Análise de Telemetria: Déficit de Reta & Balanço Traseiro",
+    "sectorFocus": "Setor 1 (Reta Principal) & Curva 4",
+    "description": "Nosso carro perdeu 0.34s para o rival de referência no Setor 1. Compare os traços de velocidade e temperatura dos freios para isolar a causa raiz.",
+    "distances": [
+      0,
+      350,
+      700,
+      1050,
+      1400,
+      1750,
+      2100,
+      2450,
+      2800,
+      3150,
+      3500,
+      3850,
+      4200
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        288,
+        316,
+        321,
+        142,
+        185,
+        256,
+        268,
+        128,
+        194,
+        275,
+        298,
+        165,
+        292
+      ],
+      "rivalSpeed": [
+        290,
+        324,
+        334,
+        144,
+        184,
+        255,
+        270,
+        129,
+        193,
+        276,
+        309,
+        166,
+        296
+      ]
+    },
+    "chart2": {
+      "title": "Temperatura de Freios Dianteiros (°C)",
+      "yLabel": "Temp. Freio (°C)",
+      "playerLabel": "Apex Racing (Freio Diant.)",
+      "referenceLabel": "Limite Ideal (Ref.)",
+      "playerSeries": [
+        410,
+        460,
+        490,
+        780,
+        610,
+        520,
+        495,
+        760,
+        590,
+        510,
+        480,
+        720,
+        430
+      ],
+      "referenceSeries": [
+        405,
+        450,
+        475,
+        770,
+        600,
+        515,
+        490,
+        755,
+        585,
+        505,
+        475,
+        710,
+        425
+      ],
+      "thresholdValue": 850,
+      "thresholdLabel": "Limite Crítico (850°C)"
+    },
+    "options": [
+      {
+        "id": "opt_c",
+        "label": "Perda de aderência mecânica na saída de curva lenta",
+        "detail": "Amaciar barra estabilizadora traseira e reduzir pressão dos pneus.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_d",
+        "label": "Corte prematuro de entrega elétrica (ERS) antes da freada",
+        "detail": "Alterar mapa de descarga da bateria para modo contínuo.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Arrasto aerodinâmico excessivo nas retas (Ângulo de asa alto)",
+        "detail": "Reduzir carga da asa traseira em 2 cliques para recuperar +12 km/h de Vmax.",
+        "isCorrect": true
+      },
+      {
+        "id": "opt_b",
+        "label": "Superaquecimento crítico de freio na Curva 4",
+        "detail": "Abrir dutos de refrigeração dianteiros em +15%.",
+        "isCorrect": false
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.25,
+      "setupBonusTireWear": 0.96,
+      "summary": "Asa traseira otimizada: -0.25s/volta e -4% de desgaste."
+    },
+    "penalty": {
+      "setupBonusPace": 0.22,
+      "setupBonusTireWear": 1.08,
+      "summary": "Diagnóstico incorreto desequilibrou o carro: +0.22s/volta e +8% de desgaste."
+    },
+    "debrief": "Os freios permaneceram dentro da janela térmica (<850°C) e a velocidade em curva foi idêntica à do rival. Porém, nos trechos de 700m e 3500m (retas), nosso carro sofreu um déficit de 11–13 km/h típico de arrasto excessivo."
+  },
+  {
+    "id": "tel_02",
+    "title": "Análise de Telemetria: Fadiga Térmica em Freada Pesada",
+    "sectorFocus": "Setor 2 (Curva 4 - Hairpin)",
+    "description": "O piloto relatou pedal longo e travamento da roda dianteira direita a partir da 4ª volta do stint. Inspecione a telemetria.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        295,
+        328,
+        331,
+        96,
+        178,
+        260,
+        284,
+        152,
+        210,
+        290,
+        314,
+        138,
+        298
+      ],
+      "rivalSpeed": [
+        295,
+        329,
+        332,
+        112,
+        184,
+        262,
+        285,
+        154,
+        211,
+        291,
+        315,
+        140,
+        299
+      ]
+    },
+    "chart2": {
+      "title": "Temperatura de Freios (°C)",
+      "yLabel": "Temp. Freio (°C)",
+      "playerLabel": "Apex Racing (Freio Diant.)",
+      "referenceLabel": "Rival de Referência",
+      "playerSeries": [
+        430,
+        480,
+        520,
+        1020,
+        810,
+        670,
+        610,
+        890,
+        720,
+        630,
+        580,
+        840,
+        510
+      ],
+      "referenceSeries": [
+        410,
+        445,
+        470,
+        795,
+        620,
+        530,
+        490,
+        740,
+        595,
+        510,
+        475,
+        705,
+        435
+      ],
+      "thresholdValue": 900,
+      "thresholdLabel": "Zona de Vitrificação (900°C)"
+    },
+    "options": [
+      {
+        "id": "opt_b",
+        "label": "Falta de potência máxima no motor a combustão",
+        "detail": "Enriquecer mistura de combustível no mapa de corrida.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_c",
+        "label": "Degradação térmica dos pneus traseiros em curvas rápidas",
+        "detail": "Aumentar cambagem traseira e subir pressão em 1.0 psi.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_d",
+        "label": "Excesso de carga aerodinâmica dianteira causando saída de traseira",
+        "detail": "Reduzir flap da asa dianteira em 3 graus.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Superaquecimento severo de freio na Curva 4 (1200m)",
+        "detail": "Aumentar dutos de arrefecimento de freio e mover balanço 1.5% para trás.",
+        "isCorrect": true
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.22,
+      "setupBonusTireWear": 0.9,
+      "summary": "Refrigeração de freio corrigida: -0.22s/volta e -10% de desgaste por travamentos."
+    },
+    "penalty": {
+      "setupBonusPace": 0.25,
+      "setupBonusTireWear": 1.15,
+      "summary": "Freios continuam vitrificando: +0.25s/volta e +15% de desgaste."
+    },
+    "debrief": "Aos 1200m (Curva 4), a temperatura dos freios atingiu 1020°C (acima do limite de 900°C), forçando o piloto a frear mais cedo e perder 16 km/h no vértice."
+  },
+  {
+    "id": "tel_03",
+    "title": "Análise de Telemetria: Queda de Ritmo em Fim de Stint",
+    "sectorFocus": "Setor 3 (Sequência de Alta Velocidade)",
+    "description": "O carro é competitivo nas primeiras 3 voltas, mas perde 0.6s por volta após a 6ª volta. Analise a temperatura da carcaça dos pneus traseiros.",
+    "distances": [
+      0,
+      450,
+      900,
+      1350,
+      1800,
+      2250,
+      2700,
+      3150,
+      3600,
+      4050,
+      4500,
+      4950,
+      5400
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        290,
+        315,
+        240,
+        252,
+        180,
+        285,
+        210,
+        195,
+        275,
+        225,
+        218,
+        292,
+        301
+      ],
+      "rivalSpeed": [
+        291,
+        316,
+        248,
+        264,
+        185,
+        286,
+        222,
+        208,
+        277,
+        238,
+        232,
+        294,
+        302
+      ]
+    },
+    "chart2": {
+      "title": "Temperatura de Pneus Traseiros (°C)",
+      "yLabel": "Temp. Pneu (°C)",
+      "playerLabel": "Apex Racing (Pneu Tras.)",
+      "referenceLabel": "Janela Ideal (Rival)",
+      "playerSeries": [
+        98,
+        102,
+        114,
+        121,
+        118,
+        112,
+        124,
+        128,
+        119,
+        127,
+        131,
+        118,
+        112
+      ],
+      "referenceSeries": [
+        96,
+        98,
+        102,
+        104,
+        101,
+        99,
+        103,
+        105,
+        101,
+        104,
+        105,
+        100,
+        98
+      ],
+      "thresholdValue": 115,
+      "thresholdLabel": "Limite de Blistering (115°C)"
+    },
+    "options": [
+      {
+        "id": "opt_d",
+        "label": "Subesterço crônico na entrada de curvas lentas",
+        "detail": "Endurecer molas dianteiras e aumentar asa dianteira.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Degradação térmica traseira severa (superaquecimento acima de 115°C)",
+        "detail": "Ajustar geometria da suspensão traseira e reduzir convergência (toe-in).",
+        "isCorrect": true
+      },
+      {
+        "id": "opt_b",
+        "label": "Arrasto excessivo na reta principal",
+        "detail": "Remover carga da asa traseira para ganhar velocidade final.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_c",
+        "label": "Mapeamento de ERS descarregando tarde demais",
+        "detail": "Antecipar entrega elétrica para a saída da Curva 1.",
+        "isCorrect": false
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.15,
+      "setupBonusTireWear": 0.85,
+      "summary": "Janela térmica estabilizada: -0.15s/volta e -15% de desgaste de pneus!"
+    },
+    "penalty": {
+      "setupBonusPace": 0.18,
+      "setupBonusTireWear": 1.18,
+      "summary": "Blistering agravado: +0.18s/volta e +18% de desgaste."
+    },
+    "debrief": "A temperatura dos pneus traseiros ultrapassou 125°C nos trechos de alta carga lateral (2700m–4500m), causando perda de tração e degradação acelerada."
+  },
+  {
+    "id": "tel_04",
+    "title": "Análise de Telemetria: Gestão de Energia Híbrida (ERS)",
+    "sectorFocus": "Saída de Curvas & Retas Opostas",
+    "description": "A velocidade máxima está ok no início da reta, mas o carro sofre um corte abrupto de aceleração antes da zona de freada (derating). Verifique o ERS.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        292,
+        319,
+        304,
+        130,
+        195,
+        268,
+        288,
+        274,
+        145,
+        210,
+        294,
+        282,
+        295
+      ],
+      "rivalSpeed": [
+        292,
+        320,
+        326,
+        131,
+        196,
+        269,
+        298,
+        306,
+        146,
+        211,
+        304,
+        312,
+        298
+      ]
+    },
+    "chart2": {
+      "title": "Implantação de Bateria / ERS (%)",
+      "yLabel": "ERS Deploy (%)",
+      "playerLabel": "Apex Racing (ERS %)",
+      "referenceLabel": "Mapa Otimizado (Rival)",
+      "playerSeries": [
+        95,
+        100,
+        15,
+        0,
+        85,
+        95,
+        20,
+        0,
+        0,
+        90,
+        25,
+        0,
+        80
+      ],
+      "referenceSeries": [
+        80,
+        85,
+        85,
+        0,
+        65,
+        75,
+        80,
+        78,
+        0,
+        70,
+        80,
+        82,
+        75
+      ],
+      "thresholdValue": 50,
+      "thresholdLabel": "Entrega Mínima em Reta (50%)"
+    },
+    "options": [
+      {
+        "id": "opt_c",
+        "label": "Asa dianteira com ângulo insuficiente",
+        "detail": "Adicionar +2 graus de flap dianteiro para melhorar contorno.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_d",
+        "label": "Desgaste prematuro do composto macio",
+        "detail": "Trocar pressão dos pneus para preservar ombro externo.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Mapeamento ineficiente de ERS (descarga precoce e clipping no fim das retas)",
+        "detail": "Suavizar curva de deploy elétrico e aumentar regeneração MGU-K nas freadas.",
+        "isCorrect": true
+      },
+      {
+        "id": "opt_b",
+        "label": "Superaquecimento dos dutos de freio traseiros",
+        "detail": "Abrir dutos traseiros e reduzir freio motor.",
+        "isCorrect": false
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.28,
+      "setupBonusTireWear": 0.98,
+      "summary": "Mapa de ERS calibrado: -0.28s/volta sem perda de confiabilidade."
+    },
+    "penalty": {
+      "setupBonusPace": 0.24,
+      "setupBonusTireWear": 1.05,
+      "summary": "Clipping agravado nas retas: +0.24s/volta."
+    },
+    "debrief": "O carro gastou 100% da carga elétrica nos primeiros metros de saída de curva, zerando o ERS (0%) na segunda metade das retas (800m, 2800m e 4400m), perdendo até 30 km/h antes da freada."
+  },
+  {
+    "id": "tel_05",
+    "title": "Análise TL2: Instabilidade Aerodinâmica em Curvas Rápidas",
+    "sectorFocus": "Esses de Alta Velocidade",
+    "description": "O carro perde tempo justamente nas mudanças de direção rápidas (1600m–3200m), enquanto a velocidade de reta está competitiva.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        298,
+        325,
+        329,
+        145,
+        224,
+        212,
+        230,
+        198,
+        242,
+        290,
+        318,
+        155,
+        297
+      ],
+      "rivalSpeed": [
+        298,
+        324,
+        328,
+        146,
+        242,
+        231,
+        248,
+        216,
+        256,
+        291,
+        318,
+        156,
+        298
+      ]
+    },
+    "chart2": {
+      "title": "Temperatura de Pneus Dianteiros (°C)",
+      "yLabel": "Temp. Pneu Diant. (°C)",
+      "playerLabel": "Apex Racing (Pneu Diant.)",
+      "referenceLabel": "Janela Ideal (Rival)",
+      "playerSeries": [
+        86,
+        85,
+        84,
+        92,
+        116,
+        120,
+        118,
+        115,
+        114,
+        94,
+        88,
+        96,
+        87
+      ],
+      "referenceSeries": [
+        90,
+        91,
+        90,
+        94,
+        102,
+        104,
+        103,
+        101,
+        100,
+        95,
+        92,
+        95,
+        91
+      ],
+      "thresholdValue": 110,
+      "thresholdLabel": "Limite de Subesterço (110°C)"
+    },
+    "options": [
+      {
+        "id": "opt_b",
+        "label": "Excesso de potência elétrica causando patinagem",
+        "detail": "Reduzir entrega de torque do MGU-K abaixo de 120 km/h.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_c",
+        "label": "Superaquecimento dos discos de freio na reta oposta",
+        "detail": "Ampliar entrada de ar dos freios dianteiros.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_d",
+        "label": "Relação de marcha muito curta na reta principal",
+        "detail": "Alongar 7ª e 8ª marchas para evitar corte de giro.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Subesterço em alta velocidade por falta de carga aerodinâmica dianteira",
+        "detail": "Aumentar ângulo da asa dianteira e ajustar altura do assoalho (rake).",
+        "isCorrect": true
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.24,
+      "setupBonusTireWear": 0.92,
+      "summary": "Equilíbrio dianteiro restaurado: -0.24s/volta e -8% de desgaste."
+    },
+    "penalty": {
+      "setupBonusPace": 0.21,
+      "setupBonusTireWear": 1.12,
+      "summary": "Carro continua saindo de frente: +0.21s/volta e +12% de desgaste."
+    },
+    "debrief": "Nos esses rápidos (1600m–3200m), a falta de downforce dianteiro fez o pneu dianteiro arrastar no asfalto (graining/superaquecimento >115°C), derrubando a velocidade de contorno em ~18 km/h."
+  },
+  {
+    "id": "tel_06",
+    "title": "Análise de Setup: Porpoising & Perda de Carga no Assoalho",
+    "sectorFocus": "Frenagem da Reta Principal & Setor 2",
+    "description": "O piloto relata oscilação vertical severa acima de 295 km/h e instabilidade na entrada das curvas rápidas. Verifique a telemetria.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        294,
+        318,
+        310,
+        136,
+        188,
+        260,
+        278,
+        144,
+        204,
+        286,
+        305,
+        152,
+        294
+      ],
+      "rivalSpeed": [
+        295,
+        322,
+        325,
+        141,
+        192,
+        262,
+        282,
+        147,
+        207,
+        289,
+        316,
+        155,
+        297
+      ]
+    },
+    "chart2": {
+      "title": "Altura do Assoalho / Carga Vertical (mm)",
+      "yLabel": "Ride Height (mm)",
+      "playerLabel": "Apex Racing (Altura mm)",
+      "referenceLabel": "Altura Estável (Rival)",
+      "playerSeries": [
+        24,
+        16,
+        6,
+        29,
+        25,
+        19,
+        8,
+        28,
+        24,
+        18,
+        7,
+        27,
+        23
+      ],
+      "referenceSeries": [
+        25,
+        20,
+        16,
+        28,
+        24,
+        21,
+        17,
+        27,
+        24,
+        20,
+        16,
+        26,
+        24
+      ],
+      "thresholdValue": 12,
+      "thresholdLabel": "Limite de Estol do Assoalho (12mm)"
+    },
+    "options": [
+      {
+        "id": "opt_d",
+        "label": "Corte de energia do ERS no fim das retas",
+        "detail": "Alterar mapa de recuperação do MGU-H.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Porpoising (estol do assoalho abaixo de 12mm em alta velocidade)",
+        "detail": "Elevar altura traseira em +3mm e enrijecer molas de compressão (heave spring).",
+        "isCorrect": true
+      },
+      {
+        "id": "opt_b",
+        "label": "Superaquecimento dos discos de freio na Curva 1",
+        "detail": "Aumentar abertura dos dutos dianteiros em 10%.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_c",
+        "label": "Falta de tração mecânica nas curvas de baixa velocidade",
+        "detail": "Reduzir pressão dos pneus traseiros em 1.5 psi.",
+        "isCorrect": false
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.2,
+      "setupBonusTireWear": 0.95,
+      "summary": "Assoalho estabilizado sem porpoising: -0.20s/volta e -5% de desgaste."
+    },
+    "penalty": {
+      "setupBonusPace": 0.19,
+      "setupBonusTireWear": 1.1,
+      "summary": "Carro continua quicando nas retas: +0.19s/volta e +10% de desgaste."
+    },
+    "debrief": "Nos trechos de máxima velocidade (800m, 2400m e 4000m), a altura do assoalho caiu para 6–8mm (abaixo dos 12mm críticos), provocando estol aerodinâmico e perda de confiança na freada."
+  },
+  {
+    "id": "tel_07",
+    "title": "Análise de Setup: Tração em Saída de Curva Lenta",
+    "sectorFocus": "Setor 1 & Hairpins",
+    "description": "O carro patina na retomada de 2ª e 3ª marchas, perdendo tempo logo após os vértices lentos. Analise a rotação e temperatura traseira.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        290,
+        320,
+        324,
+        118,
+        158,
+        250,
+        275,
+        110,
+        162,
+        278,
+        308,
+        134,
+        286
+      ],
+      "rivalSpeed": [
+        291,
+        321,
+        325,
+        121,
+        174,
+        256,
+        277,
+        114,
+        178,
+        282,
+        310,
+        146,
+        294
+      ]
+    },
+    "chart2": {
+      "title": "Pico de Temperatura Superficial Traseira (°C)",
+      "yLabel": "Temp. Superfície (°C)",
+      "playerLabel": "Apex Racing (Pneu Tras.)",
+      "referenceLabel": "Referência Ideal",
+      "playerSeries": [
+        94,
+        93,
+        92,
+        118,
+        132,
+        108,
+        98,
+        122,
+        135,
+        110,
+        99,
+        128,
+        105
+      ],
+      "referenceSeries": [
+        93,
+        92,
+        91,
+        101,
+        105,
+        99,
+        95,
+        102,
+        106,
+        100,
+        95,
+        104,
+        96
+      ],
+      "thresholdValue": 115,
+      "thresholdLabel": "Limite de Patinagem Térmica (115°C)"
+    },
+    "options": [
+      {
+        "id": "opt_b",
+        "label": "Arrasto aerodinâmico excessivo na reta oposta",
+        "detail": "Reduzir ângulo da asa traseira.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_c",
+        "label": "Superaquecimento dos freios dianteiros",
+        "detail": "Abrir dutos de freio dianteiros.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_d",
+        "label": "Falta de carga elétrica do ERS na reta principal",
+        "detail": "Ativar modo de recarga máxima no setor 3.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Bloqueio de diferencial agressivo causando patinagem na saída de curvas lentas",
+        "detail": "Reduzir pré-carga do diferencial (on-throttle) e amaciar suspensão traseira.",
+        "isCorrect": true
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.21,
+      "setupBonusTireWear": 0.9,
+      "summary": "Diferencial calibrado para tração: -0.21s/volta e -10% de desgaste traseiro."
+    },
+    "penalty": {
+      "setupBonusPace": 0.2,
+      "setupBonusTireWear": 1.14,
+      "summary": "Patinagem persiste nas saídas de curva: +0.20s/volta e +14% de desgaste."
+    },
+    "debrief": "Logo após os pontos de baixa velocidade (1600m, 3200m e 4400m), os picos de >130°C na superfície traseira e o déficit de 12–16 km/h na aceleração comprovam wheelspin por diferencial travado."
+  },
+  {
+    "id": "tel_08",
+    "title": "Análise de Setup: Aquecimento Lento de Pneus Dianteiros",
+    "sectorFocus": "Setor 1 & Volta de Classificação",
+    "description": "Na simulação de volta rápida, o carro leva meio setor para ganhar aderência dianteira, comprometendo a Curva 1 e 2.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        292,
+        321,
+        323,
+        128,
+        174,
+        251,
+        279,
+        146,
+        206,
+        287,
+        314,
+        153,
+        296
+      ],
+      "rivalSpeed": [
+        292,
+        322,
+        324,
+        142,
+        189,
+        258,
+        280,
+        147,
+        207,
+        288,
+        315,
+        154,
+        297
+      ]
+    },
+    "chart2": {
+      "title": "Temperatura de Pneus Dianteiros (°C)",
+      "yLabel": "Temp. Pneu Diant. (°C)",
+      "playerLabel": "Apex Racing (Pneu Diant.)",
+      "referenceLabel": "Janela Ótima (Rival)",
+      "playerSeries": [
+        68,
+        70,
+        71,
+        74,
+        78,
+        84,
+        88,
+        91,
+        93,
+        94,
+        93,
+        95,
+        94
+      ],
+      "referenceSeries": [
+        90,
+        91,
+        92,
+        95,
+        97,
+        98,
+        96,
+        97,
+        98,
+        97,
+        95,
+        98,
+        96
+      ],
+      "thresholdValue": 85,
+      "thresholdLabel": "Temperatura Mínima de Aderência (85°C)"
+    },
+    "options": [
+      {
+        "id": "opt_c",
+        "label": "Excesso de arrasto aerodinâmico nas retas",
+        "detail": "Diminuir flap da asa traseira.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_d",
+        "label": "Perda de pressão hidráulica nos freios traseiros",
+        "detail": "Mover balanço de freio para dianteira.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Pneus dianteiros abaixo da janela térmica (<85°C) no Setor 1",
+        "detail": "Fechar parcialmente dutos de freio dianteiros para transferir calor às rodas e ajustar convergência.",
+        "isCorrect": true
+      },
+      {
+        "id": "opt_b",
+        "label": "Degradação severa dos pneus traseiros no Setor 3",
+        "detail": "Reduzir cambagem traseira.",
+        "isCorrect": false
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.19,
+      "setupBonusTireWear": 0.96,
+      "summary": "Aquecimento dianteiro otimizado para Qualy e relargadas: -0.19s/volta."
+    },
+    "penalty": {
+      "setupBonusPace": 0.18,
+      "setupBonusTireWear": 1.07,
+      "summary": "Frente continua fria e sem grip no Setor 1: +0.18s/volta."
+    },
+    "debrief": "Entre 0m e 2000m, os pneus dianteiros ficaram entre 68°C e 78°C (abaixo dos 85°C mínimos), causando perda de 14–15 km/h nas primeiras curvas antes do pneu finalmente aquecer."
+  },
+  {
+    "id": "tel_09",
+    "title": "Análise de Setup: Eficiência de Assoalho em Vento Cruzado",
+    "sectorFocus": "Setor 2 & Retas Expostas",
+    "description": "Em condições de rajada lateral, o carro perde velocidade de contorno no Setor 2 e exige correções constantes no volante.",
+    "distances": [
+      0,
+      400,
+      800,
+      1200,
+      1600,
+      2000,
+      2400,
+      2800,
+      3200,
+      3600,
+      4000,
+      4400,
+      4800
+    ],
+    "chart1": {
+      "title": "Velocidade x Distância da Volta (km/h)",
+      "yLabel": "Velocidade (km/h)",
+      "playerSpeed": [
+        291,
+        319,
+        322,
+        139,
+        185,
+        246,
+        266,
+        138,
+        198,
+        282,
+        311,
+        151,
+        293
+      ],
+      "rivalSpeed": [
+        292,
+        320,
+        323,
+        141,
+        191,
+        260,
+        280,
+        144,
+        205,
+        286,
+        313,
+        153,
+        295
+      ]
+    },
+    "chart2": {
+      "title": "Balanço Aerodinâmico Dinâmico (% Dianteiro)",
+      "yLabel": "Aero Balance (%)",
+      "playerLabel": "Apex Racing (% Diant.)",
+      "referenceLabel": "Alvo Neutro (Rival)",
+      "playerSeries": [
+        45,
+        45,
+        44,
+        42,
+        36,
+        34,
+        35,
+        38,
+        37,
+        41,
+        44,
+        43,
+        45
+      ],
+      "referenceSeries": [
+        45,
+        45,
+        45,
+        44,
+        44,
+        45,
+        45,
+        44,
+        44,
+        45,
+        45,
+        45,
+        45
+      ],
+      "thresholdValue": 40,
+      "thresholdLabel": "Limite de Estabilidade (40%)"
+    },
+    "options": [
+      {
+        "id": "opt_d",
+        "label": "Desgaste acentuado dos pneus traseiros em freada",
+        "detail": "Aumentar pressão dos pneus traseiros.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_a",
+        "label": "Migração aerodinâmica para trás em curvas de média/alta (perda de carga dianteira)",
+        "detail": "Ajustar ângulo das aletas do difusor e compensar com +1.5° de asa dianteira.",
+        "isCorrect": true
+      },
+      {
+        "id": "opt_b",
+        "label": "Clipping de bateria ERS na reta oposta",
+        "detail": "Reduzir potência elétrica na saída da Curva 1.",
+        "isCorrect": false
+      },
+      {
+        "id": "opt_c",
+        "label": "Superaquecimento extremo dos discos de freio",
+        "detail": "Abrir dutos de refrigeração.",
+        "isCorrect": false
+      }
+    ],
+    "reward": {
+      "setupBonusPace": -0.22,
+      "setupBonusTireWear": 0.94,
+      "summary": "Mapa aerodinâmico estabilizado: -0.22s/volta e -6% de desgaste."
+    },
+    "penalty": {
+      "setupBonusPace": 0.2,
+      "setupBonusTireWear": 1.1,
+      "summary": "Balanço instável mantido: +0.20s/volta e +10% de desgaste."
+    },
+    "debrief": "Entre 1600m e 3200m, o centro de pressão deslocou-se para trás (caindo abaixo de 40% dianteiro), tirando aderência do eixo frontal nas curvas rápidas."
+  }
+]
